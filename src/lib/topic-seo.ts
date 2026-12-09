@@ -1,6 +1,6 @@
 import type { CmsPage } from './data';
 import { getLocalService, type LocalServiceSlug } from './local-seo';
-import { applySeoPageOverride, type SeoPageOverride } from './seo-overrides';
+import { applySeoPageOverride, hasSeoPageOverride, isSeoPageNoindex, type SeoPageOverride } from './seo-overrides';
 import {
 	breadcrumbListNode,
 	coreServiceId,
@@ -1320,12 +1320,24 @@ function generatedFaqs(seed: TopicSeed, service: ReturnType<typeof generatedServ
 	];
 }
 
+export function isActiveTopicSeoPage(page: TopicSeoPage): boolean {
+	return hasSeoPageOverride('topic', page.serviceSlug, page.slug);
+}
+
+export function isIndexableTopicSeoPage(page: TopicSeoPage): boolean {
+	return isActiveTopicSeoPage(page) && !isSeoPageNoindex('topic', page.serviceSlug, page.slug);
+}
+
 export function getTopicSeoPages(): TopicSeoPage[] {
-	return TOPIC_SEO_PAGES;
+	return TOPIC_SEO_PAGES.filter(isActiveTopicSeoPage);
 }
 
 export function getTopicSeoPagesForService(serviceSlug: string): TopicSeoPage[] {
-	return TOPIC_SEO_PAGES.filter((page) => page.serviceSlug === serviceSlug);
+	return getTopicSeoPages().filter((page) => page.serviceSlug === serviceSlug);
+}
+
+export function getIndexableTopicSeoPagesForService(serviceSlug: string): TopicSeoPage[] {
+	return getTopicSeoPagesForService(serviceSlug).filter(isIndexableTopicSeoPage);
 }
 
 function topicNavigationKey(page: TopicSeoPage): string {
@@ -1370,7 +1382,7 @@ function topicNavigationKey(page: TopicSeoPage): string {
 }
 
 export function getFeaturedTopicSeoPagesForService(serviceSlug: string): TopicSeoPage[] {
-	const pages = getTopicSeoPagesForService(serviceSlug);
+	const pages = getIndexableTopicSeoPagesForService(serviceSlug);
 	const featuredSlugs = FEATURED_TOPIC_SLUGS[serviceSlug as LocalServiceSlug] ?? [];
 	const bySlug = new Map(pages.map((page) => [page.slug, page]));
 	const featured = featuredSlugs
@@ -1387,7 +1399,7 @@ export function getTopicNavigationGroups(serviceSlug: string): TopicNavigationGr
 	const service = serviceSlug as LocalServiceSlug;
 	const copy = TOPIC_GROUP_COPY[service];
 	if (!copy) return [];
-	const pages = getTopicSeoPagesForService(serviceSlug);
+	const pages = getIndexableTopicSeoPagesForService(serviceSlug);
 
 	return copy
 		.map(([key, title, description]) => ({
@@ -1402,7 +1414,7 @@ export function getTopicNavigationGroups(serviceSlug: string): TopicNavigationGr
 }
 
 export function getTopicSeoPage(serviceSlug: string, topicSlug: string): TopicSeoPage | undefined {
-	return TOPIC_SEO_PAGES.find((page) => page.serviceSlug === serviceSlug && page.slug === topicSlug);
+	return getTopicSeoPages().find((page) => page.serviceSlug === serviceSlug && page.slug === topicSlug);
 }
 
 export function hasTopicService(serviceSlug: string): boolean {

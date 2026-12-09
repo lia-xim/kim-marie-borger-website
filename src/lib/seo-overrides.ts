@@ -77,6 +77,7 @@ export interface SeoPageOverride {
 	priority?: 'P1' | 'P2' | 'P3';
 	status?: string;
 	enabled?: boolean;
+	noindex?: boolean;
 	seoTitle?: string;
 	seoDescription?: string;
 	hero?: {
@@ -163,6 +164,22 @@ export function getSeoPageOverrideByPath(
 	return override;
 }
 
+export function hasSeoPageOverride(
+	pageKind: SeoPageKind,
+	serviceSlug: string,
+	pageSlug: string,
+): boolean {
+	return Boolean(getSeoPageOverride(pageKind, serviceSlug, pageSlug));
+}
+
+export function isSeoPageNoindex(
+	pageKind: SeoPageKind,
+	serviceSlug: string,
+	pageSlug: string,
+): boolean {
+	return getSeoPageOverride(pageKind, serviceSlug, pageSlug)?.noindex === true;
+}
+
 export function mergeSeoPageOverrides(
 	fallback?: SeoPageOverride,
 	primary?: SeoPageOverride,
@@ -172,6 +189,7 @@ export function mergeSeoPageOverrides(
 	const merged: SeoPageOverride = {
 		...fallback,
 		...primary,
+		noindex: primary.noindex ?? fallback.noindex,
 		seoTitle: primary.seoTitle ?? fallback.seoTitle,
 		seoDescription: primary.seoDescription ?? fallback.seoDescription,
 	};

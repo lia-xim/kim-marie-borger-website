@@ -97,6 +97,7 @@ export const SeoPageCollection: Collection = {
 		},
 		{ name: 'status', label: 'Arbeitsstatus', type: 'string' },
 		{ name: 'enabled', label: 'Override aktiv', type: 'boolean' },
+		{ name: 'noindex', label: 'Von Suchmaschinen ausschliessen (noindex)', type: 'boolean' },
 		{ name: 'seoTitle', label: 'Meta-Titel', type: 'string', isTitle: true, required: true },
 		{ name: 'seoDescription', label: 'Meta-Beschreibung', type: 'string', ui: { component: 'textarea' } },
 		{

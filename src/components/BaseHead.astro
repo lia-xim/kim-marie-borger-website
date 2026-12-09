@@ -66,7 +66,7 @@ const heroPreloadHref = !onVercel && isOptimizable(preloadImage) ? preloadImage 
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 <link rel="manifest" href="/site.webmanifest" />
 <link rel="sitemap" href="/sitemap.xml" />
-<meta name="robots" content={noindex ? 'noindex,follow' : 'index,follow'} />
+<meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow'} />
 
 {/* font-display:optional verwirft eine Schrift, die nicht im ~100ms-Fenster da
     ist. Ohne diese Preloads saehen Erstbesucher praktisch nie Cormorant/Manrope.

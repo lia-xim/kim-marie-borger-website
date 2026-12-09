@@ -1195,6 +1195,7 @@ type SeoPage implements Node & Document {
   priority: String
   status: String
   enabled: Boolean
+  noindex: Boolean
   seoTitle: String!
   seoDescription: String
   hero: SeoPageHero
@@ -1338,6 +1339,7 @@ input SeoPageFilter {
   priority: StringFilter
   status: StringFilter
   enabled: BooleanFilter
+  noindex: BooleanFilter
   seoTitle: StringFilter
   seoDescription: StringFilter
   hero: SeoPageHeroFilter
@@ -2101,6 +2103,7 @@ input SeoPageMutation {
   priority: String
   status: String
   enabled: Boolean
+  noindex: Boolean
   seoTitle: String
   seoDescription: String
   hero: SeoPageHeroMutation

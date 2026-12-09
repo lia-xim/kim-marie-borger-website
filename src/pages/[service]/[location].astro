@@ -79,6 +79,7 @@ const jsonLd = localPage
 	? localSeoJsonLd(Astro.site ?? new URL(Astro.url.origin), localPage, override)
 	: topicSeoJsonLd(Astro.site ?? new URL(Astro.url.origin), topicPage!, override);
 const heroImage = firstBlockImage(data);
+const isNoindex = override?.noindex === true;
 ---
 
 <Base
@@ -88,6 +89,7 @@ const heroImage = firstBlockImage(data);
 	preloadImage={heroImage}
 	imageAlt={data.seoTitle || config?.seo?.title || 'Kim Marie Borger · Viola'}
 	bodyClass={data.bodyClass ?? undefined}
+	noindex={isNoindex}
 	structuredData={jsonLd}
 >
 	<TinaIsland

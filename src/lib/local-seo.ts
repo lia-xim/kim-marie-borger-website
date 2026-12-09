@@ -1,5 +1,5 @@
 import type { CmsPage } from './data';
-import { applySeoPageOverride, type SeoPageOverride } from './seo-overrides';
+import { applySeoPageOverride, isSeoPageNoindex, type SeoPageOverride } from './seo-overrides';
 import {
 	breadcrumbListNode,
 	coreServiceId,
@@ -593,6 +593,10 @@ const RELATED_SERVICE_SLUGS: Record<LocalServiceSlug, LocalServiceSlug[]> = {
 	unterricht: ['konzerte', 'hochzeiten', 'taufen', 'firmenfeiern'],
 };
 
+export function isIndexableLocalSeoPage(page: LocalSeoPage): boolean {
+	return !isSeoPageNoindex('local', page.service.slug, page.location.slug);
+}
+
 function pagesForServiceAndLocationSlugs(serviceSlug: string, locationSlugs: string[]): LocalSeoPage[] {
 	const service = getLocalService(serviceSlug);
 	if (!service) return [];
@@ -603,7 +607,8 @@ function pagesForServiceAndLocationSlugs(serviceSlug: string, locationSlugs: str
 }
 
 export function getPrimaryLocalSeoPagesForService(serviceSlug: string): LocalSeoPage[] {
-	return pagesForServiceAndLocationSlugs(serviceSlug, PRIMARY_LOCATION_SLUGS);
+	return pagesForServiceAndLocationSlugs(serviceSlug, PRIMARY_LOCATION_SLUGS)
+		.filter(isIndexableLocalSeoPage);
 }
 
 export function serviceLocationsHubPath(serviceOrSlug: LocalSeoService | string): string {
@@ -615,12 +620,12 @@ export function getLocationHubGroupsForService(serviceSlug: string): LocalSeoLoc
 	const grouped = LOCATION_HUB_GROUPS.map((group) => ({
 		title: group.title,
 		description: group.description,
-		pages: pagesForServiceAndLocationSlugs(serviceSlug, group.slugs),
+		pages: pagesForServiceAndLocationSlugs(serviceSlug, group.slugs).filter(isIndexableLocalSeoPage),
 	})).filter((group) => group.pages.length > 0);
 
 	const known = new Set(LOCATION_HUB_GROUPS.flatMap((group) => group.slugs));
 	const missing = getLocalSeoPagesForService(serviceSlug)
-		.filter((page) => !known.has(page.location.slug));
+		.filter((page) => !known.has(page.location.slug) && isIndexableLocalSeoPage(page));
 	if (missing.length > 0) {
 		grouped.push({
 			title: 'Weitere Orte',
@@ -639,7 +644,9 @@ export function getContextLocalSeoPagesForService(
 	return pagesForServiceAndLocationSlugs(
 		serviceSlug,
 		contextSlugs.filter((slug) => slug !== currentLocationSlug),
-	).slice(0, 8);
+	)
+		.filter(isIndexableLocalSeoPage)
+		.slice(0, 8);
 }
 
 export function getRelatedLocalSeoPagesForLocation(
@@ -655,6 +662,7 @@ export function getRelatedLocalSeoPagesForLocation(
 			const relatedService = getLocalService(slug);
 			return relatedService ? [{ service: relatedService, location }] : [];
 		})
+		.filter(isIndexableLocalSeoPage)
 		.slice(0, 4);
 }
 

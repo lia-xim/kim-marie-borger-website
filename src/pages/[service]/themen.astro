@@ -6,7 +6,7 @@ import {
 	serviceLocationsHubPath,
 } from '../../lib/local-seo';
 import {
-	getTopicSeoPagesForService,
+	getIndexableTopicSeoPagesForService,
 	getTopicNavigationGroups,
 	serviceTopicsHubPath,
 	topicPagePath,
@@ -21,7 +21,7 @@ export const prerender = true;
 
 export function getStaticPaths() {
 	return LOCAL_SERVICES
-		.filter((service) => getTopicSeoPagesForService(service.slug).length > 0)
+		.filter((service) => getIndexableTopicSeoPagesForService(service.slug).length > 0)
 		.map((service) => ({
 			params: { service: service.slug },
 		}));
@@ -30,7 +30,7 @@ export function getStaticPaths() {
 const serviceSlug = Astro.params.service?.toString() ?? '';
 const service = getLocalService(serviceSlug);
 const allTopics = service
-	? getTopicSeoPagesForService(service.slug).sort((a, b) => a.label.localeCompare(b.label))
+	? getIndexableTopicSeoPagesForService(service.slug).sort((a, b) => a.label.localeCompare(b.label))
 	: [];
 if (!service || allTopics.length === 0) return new Response('Not Found', { status: 404 });
 

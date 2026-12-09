@@ -24,6 +24,13 @@ export const COUNTRY_AREA = {
 	name: 'Deutschland',
 };
 
+export const NRW_AREA = {
+	'@type': 'AdministrativeArea',
+	name: 'Nordrhein-Westfalen',
+};
+
+export const DEFAULT_AREA_SERVED = [NRW_AREA, COUNTRY_AREA];
+
 export const CORE_SERVICE_SCHEMA: Record<CoreServiceSlug, {
 	name: string;
 	serviceType: string;
@@ -184,7 +191,7 @@ export function siteEntityJsonLd(site: URL, config?: CmsConfig | null): SchemaNo
 				email,
 				...(telephone ? { telephone } : {}),
 				contactType: 'booking request',
-				areaServed: 'DE',
+				areaServed: DEFAULT_AREA_SERVED,
 				availableLanguage: [SITE_LANGUAGE],
 			} : undefined,
 			hasOfferCatalog: nodeRef(offerCatalogId(site)),
@@ -234,7 +241,7 @@ export function coreOfferNode(site: URL, slug: CoreServiceSlug): SchemaNode {
 		url: pageUrl(site, `/${slug}/`),
 		offeredBy: nodeRef(personId(site)),
 		itemOffered: nodeRef(coreServiceId(site, slug)),
-		areaServed: COUNTRY_AREA,
+		areaServed: DEFAULT_AREA_SERVED,
 	};
 }
 
@@ -249,7 +256,7 @@ export function coreServiceNode(site: URL, slug: string, description?: string): 
 		description: description ?? service.description,
 		serviceType: service.serviceType,
 		provider: nodeRef(personId(site)),
-		areaServed: COUNTRY_AREA,
+		areaServed: DEFAULT_AREA_SERVED,
 		url: pageUrl(site, `/${slug}/`),
 		offers: nodeRef(coreOfferId(site, slug)),
 		inLanguage: SITE_LANGUAGE,

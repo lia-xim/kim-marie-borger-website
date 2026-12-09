@@ -281,7 +281,7 @@ function getFormContext(defaultOccasion: string, sourceLabel: string, path: stri
 				</form>
 			</div>
 			<aside class="contact-aside reveal">
-				{contact?.asideImage && <Img class="c-bg" src={contact.asideImage} alt="" sizes="(max-width: 900px) 94vw, 42vw" aria-hidden="true" loading="lazy" />}
+				{contact?.asideImage && <Img class="c-bg" src={contact.asideImage} alt="Kim Marie Borger mit ihrer Viola" sizes="(max-width: 900px) 94vw, 42vw" loading="lazy" />}
 				{contact?.eyebrow && <p class="eyebrow" data-tina-field={contact ? tinaFieldFrom(contact, 'eyebrow') : undefined}>{contact.eyebrow}</p>}
 				{contact?.title && <h3 class="display-s" style="margin:16px 0 14px;" data-tina-field={contact ? tinaFieldFrom(contact, 'title') : undefined}>{contact.title}</h3>}
 				{contact?.lead && <p class="lead" data-tina-field={contact ? tinaFieldFrom(contact, 'lead') : undefined}>{contact.lead}</p>}

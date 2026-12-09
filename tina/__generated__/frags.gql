@@ -398,6 +398,7 @@ fragment SeoPageParts on SeoPage {
   priority
   status
   enabled
+  noindex
   seoTitle
   seoDescription
   hero {

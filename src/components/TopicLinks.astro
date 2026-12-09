@@ -2,6 +2,7 @@
 import {
 	getFeaturedTopicSeoPagesForService,
 	getTopicSeoPage,
+	isIndexableTopicSeoPage,
 	serviceTopicsHubPath,
 	topicPagePath,
 } from '../lib/topic-seo';
@@ -16,7 +17,7 @@ const { serviceSlug, currentTopicSlug } = Astro.props;
 const service = getLocalService(serviceSlug);
 const currentTopic = currentTopicSlug ? getTopicSeoPage(serviceSlug, currentTopicSlug) : undefined;
 const sortedPages = getFeaturedTopicSeoPagesForService(serviceSlug);
-const pages = currentTopic
+const pages = currentTopic && isIndexableTopicSeoPage(currentTopic)
 	? [currentTopic, ...sortedPages.filter((page) => page.slug !== currentTopic.slug)].slice(0, 8)
 	: sortedPages.slice(0, 10);
 ---

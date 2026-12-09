@@ -1,4 +1,5 @@
 // @ts-check
+import { existsSync, readFileSync } from 'node:fs';
 import { copyFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'astro/config';
@@ -60,6 +61,31 @@ function seoPageSourcePath(parts) {
 	if (parts.length !== 2 || !CORE_SERVICE_SLUGS.has(parts[0])) return '';
 	if (parts[1] === 'orte' || parts[1] === 'themen') return '';
 	return `./src/content/seo-pages/${parts[0]}/${parts[1]}.json`;
+}
+
+/** @type {Map<string, boolean>} */
+const noindexSeoCache = new Map();
+
+/** @param {string} urlString */
+function isNoindexSeoUrl(urlString) {
+	const { pathname } = new URL(urlString);
+	const parts = pathname.replace(/^\/|\/$/g, '').split('/').filter(Boolean);
+	const sourcePath = seoPageSourcePath(parts);
+	if (!sourcePath) return false;
+	const cached = noindexSeoCache.get(sourcePath);
+	if (cached !== undefined) return cached;
+	const absPath = new URL(sourcePath, import.meta.url);
+	let result = false;
+	if (existsSync(absPath)) {
+		try {
+			const parsed = JSON.parse(readFileSync(absPath, 'utf8'));
+			result = parsed?.noindex === true;
+		} catch {
+			result = false;
+		}
+	}
+	noindexSeoCache.set(sourcePath, result);
+	return result;
 }
 
 /** @param {SitemapItem} item */
@@ -181,10 +207,11 @@ export default defineConfig({
 		mdx(),
 		sitemap({
 			xslURL: '/sitemap.xsl',
+			filter: (page) => !isNoindexSeoUrl(page),
 			serialize: serializeSitemapItem,
 			chunks: {
 				core: (item) => isCoreOrHubItem(item) ? item : undefined,
-				seo: (item) => isSeoDetailItem(item) ? item : undefined,
+				seo: (item) => isSeoDetailItem(item) && !isNoindexSeoUrl(item.url) ? item : undefined,
 				ratgeber: (item) => isGuideItem(item) ? item : undefined,
 			},
 		}),

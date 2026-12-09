@@ -238,6 +238,19 @@ function vercelNoindexHeaderOk(headers, source) {
 	});
 }
 
+function isIntentionalNoindexSeoPage(route) {
+	const parts = route.replace(/^\/|\/$/g, '').split('/').filter(Boolean);
+	if (parts.length !== 2 || !CORE_SERVICE_SLUGS.has(parts[0])) return false;
+	if (parts[1] === 'orte' || parts[1] === 'themen') return false;
+	const jsonPath = path.join('src', 'content', 'seo-pages', parts[0], `${parts[1]}.json`);
+	if (!existsSync(jsonPath)) return false;
+	try {
+		return JSON.parse(readFileSync(jsonPath, 'utf8'))?.noindex === true;
+	} catch {
+		return false;
+	}
+}
+
 const issues = [];
 const schemaDefinitions = new Map();
 const htmlFiles = walkFiles(output.root)
@@ -296,9 +309,15 @@ for (const file of htmlFiles.sort()) {
 		}
 	}
 
+	const intentionalNoindex = isIntentionalNoindexSeoPage(page);
 	if (!robots) issues.push(['warn', page, 'missing robots meta tag']);
 	if (is404 && !/noindex/i.test(robots)) issues.push(['error', page, '404 page is missing noindex']);
-	if (!is404 && /noindex/i.test(robots)) issues.push(['error', page, 'indexable page has noindex robots meta']);
+	if (intentionalNoindex && !/noindex/i.test(robots)) {
+		issues.push(['error', page, 'SEO page marked noindex in JSON is missing noindex robots meta']);
+	}
+	if (!is404 && !intentionalNoindex && /noindex/i.test(robots)) {
+		issues.push(['error', page, 'indexable page has noindex robots meta']);
+	}
 	if (!is404 && h1s.length !== 1) issues.push(['error', page, `expected exactly one h1, found ${h1s.length}`]);
 
 	if (!is404) {
