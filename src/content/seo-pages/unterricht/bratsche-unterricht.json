@@ -8,12 +8,12 @@
   "priority": "P2",
   "status": "manual-intent-differentiated-2026-07-29",
   "enabled": true,
-  "seoTitle": "Bratsche Unterricht | Viola lernen",
-  "seoDescription": "Bratsche Unterricht: Unterricht für Viola oder Bratsche mit Probestunde, Übeplan, Klang, Haltung und Bogenführung.",
+  "seoTitle": "Bratschenunterricht & Viola lernen | Kostenlose Probestunde",
+  "seoDescription": "Persönlicher Bratschenunterricht für Anfänger, Umsteiger von der Geige und Fortgeschrittene: Klang, Haltung, Altschlüssel. Kostenlose Probestunde anfragen.",
   "hero": {
-    "eyebrow": "Unterrichtsform",
-    "title": "Bratschenunterricht für einen tragfähigen, warmen Klang.",
-    "lead": "Regelmäßige Begleitung für Bratschist:innen, die Bogenkontakt, linke Hand, Altschlüssel und musikalische Sicherheit gezielt weiterentwickeln möchten.",
+    "eyebrow": "Bratschenunterricht",
+    "title": "Bratschenunterricht für einen warmen, tragfähigen Klang.",
+    "lead": "Persönlicher Unterricht für Bratsche (Viola) – für Anfänger:innen, Umsteiger von der Geige und Fortgeschrittene. Wir arbeiten an Bogenkontakt, Haltung, Altschlüssel und deinem Repertoire.",
     "badge": "Probestunde kostenlos & unverbindlich"
   },
   "split": {
@@ -70,13 +70,30 @@
         "lede": "Der Schwerpunkt kann zwischen Klang, Technik, Lesesicherheit und Vorbereitung auf Zusammenspiel wechseln.",
         "paragraphs": [
           "Jede Stunde endet mit wenigen klaren Aufgaben und einer Vorstellung davon, woran Fortschritt hörbar wird.",
-          "Wenn du erst herausfinden möchtest, ob die Bratsche zu dir passt, ist „Bratsche lernen“ der passendere Einstieg. Altersbezogene Fragen werden auf den Kinder- und Erwachsenenseiten beantwortet.",
+          "Wer erst herausfinden möchte, ob die Bratsche das richtige Instrument ist, kann genau das in der kostenlosen Probestunde klären. Altersbezogene Fragen beantworten die Seiten für Kinder und Erwachsene.",
           "Für eine Anfrage helfen Vorerfahrung, Instrument, aktuelle Stücke, Ensemblebezug und mögliche Unterrichtstermine."
         ],
         "image": {
           "src": "/uploads/_DSC7270.webp",
           "alt": "Kim Marie Borger steht mit ihrer Viola am See"
         },
+        "ctas": [
+          {
+            "label": "Bratschenunterricht für Erwachsene",
+            "link": "/ratgeber/bratschenunterricht-erwachsene/",
+            "style": "link-line"
+          },
+          {
+            "label": "Unterschied zwischen Bratsche und Geige",
+            "link": "/ratgeber/bratsche-geige-unterschied/",
+            "style": "link-line"
+          },
+          {
+            "label": "Alle Infos zum Unterricht",
+            "link": "/unterricht/",
+            "style": "link-line"
+          }
+        ],
         "imageFirst": true
       }
     ]

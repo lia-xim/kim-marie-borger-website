@@ -8,13 +8,13 @@
   "priority": "P1",
   "status": "winter-2026-11-10-review-needed",
   "enabled": true,
-  "seoTitle": "Adventskonzert mit Viola buchen | Weihnachtliches Programm",
-  "seoDescription": "Viola für Adventskonzert, weihnachtliches Hauskonzert oder Adventsabend in Gemeinde, Verein oder Firma. Programm 30–90 Minuten, auf Wunsch moderiert.",
+  "seoTitle": "Adventskonzert mit Solo-Viola buchen | Programm & Ablauf",
+  "seoDescription": "Adventskonzert mit Solo-Viola buchen: 30–90 Minuten für Gemeinde, Kirche, Verein, Firma oder Hauskonzert. Programm und Ablauf persönlich abstimmen.",
   "hero": {
-    "eyebrow": "Advent & Weihnachten",
-    "title": "Ein Adventskonzert mit Viola – warm, ruhig und zum Zuhören.",
-    "lead": "Ihr plant einen Adventsabend in der Gemeinde, ein weihnachtliches Hauskonzert oder einen besinnlichen Programmpunkt für Verein oder Unternehmen? Ich stelle ein Viola-Programm zusammen, das zu Raum, Publikum und Länge passt.",
-    "badge": "Für Veranstalter, Gemeinden & private Gastgeber"
+    "eyebrow": "Adventskonzert buchen",
+    "title": "Adventskonzert mit Solo-Viola – warm, ruhig und auf euren Ablauf abgestimmt.",
+    "lead": "Ihr plant ein Adventskonzert in der Gemeinde, in einer kleinen Kirche, ein weihnachtliches Hauskonzert oder einen besinnlichen Programmpunkt im Verein oder Unternehmen? Ich stelle ein Viola-Programm zusammen, das zu Raum, Publikum und Dauer passt.",
+    "badge": "30–90 Minuten · Gemeinde, Verein, Firma & privat"
   },
   "split": {
     "seal": "Advent\nKonzert\nViola",
@@ -103,6 +103,10 @@
       {
         "question": "Ist ein Adventskonzert auch im Wohnzimmer möglich?",
         "answer": "Ja. Ein weihnachtliches Hauskonzert braucht einen ruhigen Platz zum Spielen und Gäste, die zuhören möchten. Die Raumgröße besprechen wir vorher."
+      },
+      {
+        "question": "Wie läuft die Buchung eines Adventskonzerts ab?",
+        "answer": "Schickt mir Datum, Ort, Raumgröße, gewünschte Dauer und ob Lesungen oder Grußworte geplant sind. Ich prüfe den Termin, schlage einen passenden Programmrahmen vor und sende ein individuelles Angebot – kostenlos und unverbindlich."
       },
       {
         "question": "Kann ein weiteres Instrument dazukommen?",

@@ -8,12 +8,12 @@
   "priority": "P2",
   "status": "manual-intent-differentiated-2026-07-29",
   "enabled": true,
-  "seoTitle": "Geigenunterricht Erwachsene | Geige lernen",
-  "seoDescription": "Geigenunterricht für Erwachsene: Unterricht für Geige, Bratsche oder Viola mit Probestunde, Übeplan, Klang, Haltung und Bogenführung.",
+  "seoTitle": "Geigenunterricht Erwachsene | Geige lernen & Probestunde",
+  "seoDescription": "Geige lernen als Erwachsene:r – neu anfangen oder nach einer Pause wieder einsteigen. Persönlicher Geigenunterricht mit kostenloser Probestunde in NRW.",
   "hero": {
     "eyebrow": "Geigenunterricht Erwachsene",
-    "title": "Geigenunterricht für Erwachsene – neu anfangen oder wieder einsteigen.",
-    "lead": "Erwachsene bringen Neugier, Erwartungen und einen vollen Alltag mit. Der Unterricht verbindet diese Voraussetzungen mit einem Lernweg, der weder kindlich erklärt noch künstlich beschleunigt wird.",
+    "title": "Geigenunterricht für Erwachsene – Geige lernen oder wieder einsteigen.",
+    "lead": "Geige lernen im Erwachsenenalter gelingt mit einem Lernweg, der Neugier, Erwartungen und einen vollen Alltag ernst nimmt – verständlich erklärt, ohne kindliche Übungen und ohne Zeitdruck.",
     "badge": "Probestunde kostenlos & unverbindlich"
   },
   "split": {
@@ -32,6 +32,18 @@
           "src": "/uploads/mq0uvva2-20250327-DSC01714.webp",
           "alt": "Kim Marie Borger sitzt mit ihrer Viola auf einer Wiese"
         },
+        "ctas": [
+          {
+            "label": "Geige nach längerer Pause wieder anfangen",
+            "link": "/ratgeber/geige-wiedereinstieg/",
+            "style": "link-line"
+          },
+          {
+            "label": "Alle Infos zum Geigen- & Bratschenunterricht",
+            "link": "/unterricht/",
+            "style": "link-line"
+          }
+        ],
         "imageFirst": false
       },
       {

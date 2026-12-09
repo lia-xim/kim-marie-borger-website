@@ -8,12 +8,12 @@
   "priority": "P1",
   "status": "manual-human-editorial-final-2026-07-29",
   "enabled": true,
-  "seoTitle": "Hochzeitsmusik Köln | Viola für Trauung",
-  "seoDescription": "Hochzeitsmusik Köln: Solo-Viola für Trauung, Empfang und Dinner in Köln. Ablauf, Wunschmusik und Preis transparent klären.",
+  "seoTitle": "Hochzeitsmusik Köln | Musikerin & Solo-Viola zur Trauung",
+  "seoDescription": "Live-Hochzeitsmusik in Köln: Musikerin mit Solo-Viola für Standesamt, Kirche, freie Trauung, Sektempfang und Dinner. Wunschstücke & Termin anfragen.",
   "hero": {
     "eyebrow": "Hochzeitsmusik in Köln",
-    "title": "Hochzeitsmusik in Köln für Trauung und Empfang.",
-    "lead": "Solo-Viola für die stillen und festlichen Momente eures Hochzeitstags: vom Einzug bis zum Sektempfang, mit Wunschliedern und klar abgestimmten Einsätzen.",
+    "title": "Hochzeitsmusik in Köln – Solo-Viola für Trauung und Empfang.",
+    "lead": "Als Musikerin begleite ich eure Hochzeit in Köln mit Solo-Viola: vom Einzug bis zum Sektempfang oder Dinner, mit Wunschliedern und klar abgestimmten Einsätzen.",
     "badge": "Anfrage kostenlos · Preis nach Ablauf"
   },
   "split": {
@@ -32,6 +32,18 @@
           "src": "/uploads/mq0uvv7v-20250327-DSC01550.webp",
           "alt": "Hochzeitsmusik in Köln - lokaler Planungsrahmen"
         },
+        "ctas": [
+          {
+            "label": "Musik im Standesamt planen",
+            "link": "/ratgeber/musik-im-standesamt/",
+            "style": "link-line"
+          },
+          {
+            "label": "Hörproben der Solo-Viola",
+            "link": "/portfolio/",
+            "style": "link-line"
+          }
+        ],
         "imageFirst": false
       },
       {
@@ -47,6 +59,18 @@
           "src": "/uploads/mq0uvva2-20250327-DSC01714.webp",
           "alt": "Hochzeitsmusik in Köln - Ablauf und Einsätze"
         },
+        "ctas": [
+          {
+            "label": "Musik zum Sektempfang planen",
+            "link": "/hochzeiten/sektempfang/",
+            "style": "link-line"
+          },
+          {
+            "label": "Alle Infos zur Hochzeitsmusik",
+            "link": "/hochzeiten/",
+            "style": "link-line"
+          }
+        ],
         "imageFirst": true
       },
       {

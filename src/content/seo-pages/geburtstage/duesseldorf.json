@@ -8,13 +8,13 @@
   "priority": "P1",
   "status": "manual-human-editorial-final-2026-07-29",
   "enabled": true,
-  "seoTitle": "Live Musik Geburtstag Düsseldorf | Viola für Feiern",
-  "seoDescription": "Live Musik Geburtstag Düsseldorf: Solo-Viola für Geburtstag, Dinner und Überraschung in Düsseldorf. Ablauf, Wunschmusik und Preis transparent klären.",
+  "seoTitle": "Musikerin für Geburtstag Düsseldorf | Live-Viola & Dinner",
+  "seoDescription": "Live-Musik zum Geburtstag in Düsseldorf: Musikerin mit Solo-Viola für runde Geburtstage, Überraschungsständchen, Empfang und Dinner. Kostenlos anfragen.",
   "hero": {
-    "eyebrow": "Live Musik Geburtstag in Düsseldorf",
+    "eyebrow": "Musikerin für Geburtstag in Düsseldorf",
     "title": "Live-Musik zum Geburtstag in Düsseldorf — persönlich statt beliebig.",
-    "lead": "Ein Lieblingslied als Überraschung, ein kurzer musikalischer Empfang oder dezente Viola zum Dinner: Wir wählen den Moment, der wirklich zur Feier passt.",
-    "badge": "Anfrage kostenlos - Preis nach Rahmen"
+    "lead": "Als Musikerin begleite ich Geburtstage in Düsseldorf mit Solo-Viola: als Lieblingslied zur Überraschung, beim Sektempfang oder dezent zum Dinner – besonders beliebt bei runden Geburtstagen.",
+    "badge": "Anfrage kostenlos · Preis nach Rahmen"
   },
   "split": {
     "sections": [
@@ -30,6 +30,18 @@
           "src": "/uploads/mq0uvvd3-20250327-DSC01769.webp",
           "alt": "Live Musik zum Geburtstag in Düsseldorf - lokaler Planungsrahmen"
         },
+        "ctas": [
+          {
+            "label": "Live-Musik als Geburtstagsgeschenk planen",
+            "link": "/ratgeber/live-musik-geburtstagsgeschenk/",
+            "style": "link-line"
+          },
+          {
+            "label": "Hörproben der Solo-Viola",
+            "link": "/portfolio/",
+            "style": "link-line"
+          }
+        ],
         "imageFirst": false
       },
       {
@@ -45,6 +57,18 @@
           "src": "/uploads/mq0uvva2-20250327-DSC01714.webp",
           "alt": "Live Musik zum Geburtstag in Düsseldorf - Ablauf und Einsätze"
         },
+        "ctas": [
+          {
+            "label": "Musikalische Überraschung planen",
+            "link": "/geburtstage/musikalische-ueberraschung-geburtstag/",
+            "style": "link-line"
+          },
+          {
+            "label": "Alle Infos zur Geburtstagsmusik",
+            "link": "/geburtstage/",
+            "style": "link-line"
+          }
+        ],
         "imageFirst": true
       },
       {

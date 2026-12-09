@@ -8,13 +8,13 @@
   "priority": "P1",
   "status": "manual-human-editorial-final-2026-07-29",
   "enabled": true,
-  "seoTitle": "Live Musik Geburtstag Köln | Viola für Feiern",
-  "seoDescription": "Live Musik Geburtstag Köln: Solo-Viola für Geburtstag, Dinner und Überraschung in Köln. Ablauf, Wunschmusik und Preis transparent klären.",
+  "seoTitle": "Musikerin für Geburtstag Köln | Live-Viola & Überraschung",
+  "seoDescription": "Live-Musik zum Geburtstag in Köln: Musikerin mit Solo-Viola für runde Geburtstage, Überraschungsständchen, Sektempfang und Dinner. Unverbindlich anfragen.",
   "hero": {
-    "eyebrow": "Live Musik Geburtstag in Köln",
+    "eyebrow": "Musikerin für Geburtstag in Köln",
     "title": "Live-Musik zum Geburtstag in Köln für einen echten Lieblingsmoment.",
-    "lead": "Solo-Viola als Überraschung, musikalischer Empfang oder ruhige Dinnerbegleitung. Der Einsatz wird so geplant, dass er zur Person und nicht nur zum Zeitplan passt.",
-    "badge": "Anfrage kostenlos - Preis nach Rahmen"
+    "lead": "Als Musikerin begleite ich Geburtstage in Köln mit Solo-Viola: als Überraschungsständchen, musikalischer Empfang oder ruhige Dinnerbegleitung – abgestimmt auf das Geburtstagskind und euren Ablauf.",
+    "badge": "Anfrage kostenlos · Preis nach Rahmen"
   },
   "split": {
     "sections": [
@@ -30,6 +30,18 @@
           "src": "/uploads/mq0uvvd3-20250327-DSC01769.webp",
           "alt": "Live Musik zum Geburtstag in Köln - lokaler Planungsrahmen"
         },
+        "ctas": [
+          {
+            "label": "Live-Musik als Geburtstagsgeschenk planen",
+            "link": "/ratgeber/live-musik-geburtstagsgeschenk/",
+            "style": "link-line"
+          },
+          {
+            "label": "Hörproben der Solo-Viola",
+            "link": "/portfolio/",
+            "style": "link-line"
+          }
+        ],
         "imageFirst": false
       },
       {
@@ -45,6 +57,18 @@
           "src": "/uploads/mq0uvva2-20250327-DSC01714.webp",
           "alt": "Live Musik zum Geburtstag in Köln - Ablauf und Einsätze"
         },
+        "ctas": [
+          {
+            "label": "Musikalische Überraschung planen",
+            "link": "/geburtstage/musikalische-ueberraschung-geburtstag/",
+            "style": "link-line"
+          },
+          {
+            "label": "Alle Infos zur Geburtstagsmusik",
+            "link": "/geburtstage/",
+            "style": "link-line"
+          }
+        ],
         "imageFirst": true
       },
       {

@@ -143,6 +143,7 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 					'Ob Live-Musik möglich ist, entscheidet das jeweilige Standesamt für den konkreten Trauraum und Termin. Fragt nach zugelassenen Musikmomenten, maximaler Dauer und der Möglichkeit, vorher in den Raum zu kommen. Haltet die bestätigten Angaben fest, bevor ihr Stücke verbindlich plant.',
 					'Für die Solo-Viola klären wir einen geeigneten Spielplatz und die Hörsituation im Raum. Fotos, Raumgröße und Gästezahl helfen bei der Einschätzung. Falls technische Anforderungen bestehen, werden sie mit dem Standesamt vor der Buchung abgestimmt.',
 				],
+				links: [{ label: 'Hochzeitsmusik mit Live-Viola kennenlernen', href: '/hochzeiten/' }],
 			},
 			{
 				title: 'Welche Stellen eignen sich?',
@@ -294,7 +295,7 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 		heroImageAlt: 'Viola, stille Detailaufnahme im warmen Licht',
 		kicker: 'Abschied',
 		lead:
-			'Die Musik für eine Beerdigung wird meist in wenigen Tagen ausgesucht. Diese Übersicht ordnet häufig gewählte Lieder nach Stil und Moment im Ablauf – und hilft, das eine Stück zu finden, das wirklich zur verstorbenen Person passt.',
+			'Passende Lieder für die Beerdigung werden meist in wenigen Tagen ausgesucht — für Trauerhalle, Kirche oder Urnenbeisetzung. Diese Übersicht ordnet häufig gewählte Stücke nach Stil und Moment im Ablauf und hilft, Musik zu finden, die wirklich zur verstorbenen Person passt.',
 		summary:
 			'Für Angehörige, die unter Zeitdruck Lieder für die Trauerfeier auswählen und eine ruhige Orientierung brauchen – klassisch, kirchlich, modern oder instrumental.',
 		keyPoints: [
@@ -347,6 +348,14 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 				],
 			},
 			{
+				title: 'Urnenbeisetzung und Lieder, die nicht nur traurig machen',
+				body: [
+					'Bei einer Urnenbeisetzung gibt es oft zuerst eine Trauerfeier in der Halle oder Kapelle und danach den kurzen Weg zur Urnenstelle oder in den Ruhewald. Draußen reicht meist ein einzelnes, vertrautes Stück; bei Frost oder Regen verlegen wir diesen Moment in die Halle.',
+					'Viele Familien fragen sich auch, ob Lieder auf einer Beerdigung immer schwer und traurig sein müssen. Nein: Ein helleres, tröstliches oder mit guten Erinnerungen verbundenes Stück kann gerade am Ende des Abschieds gut tun. Entscheidend ist, dass die Musik ehrlich zum Menschen passt — zwei bis vier Stücke lassen dabei genug Raum für Worte und Stille.',
+				],
+				links: [{ label: 'Trauermusik live mit Viola anfragen', href: '/beerdigungen/' }],
+			},
+			{
 				title: 'Beerdigung in der Advents- und Weihnachtszeit',
 				body: [
 					'Stirbt ein Mensch im Winter, findet die Trauerfeier manchmal mitten in der Adventszeit oder zwischen den Jahren statt. Manche Familien wünschen sich dann bewusst ein vertrautes Weihnachtslied, zum Beispiel „Es ist ein Ros entsprungen“ oder „Stille Nacht“ als leise Instrumentalfassung – vor allem, wenn die verstorbene Person Weihnachten geliebt hat.',
@@ -390,6 +399,21 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 				question: 'Welche Musik passt zur Beerdigung der Mutter oder des Vaters?',
 				answer:
 					'Am stärksten wirkt meist ein Lied mit persönlicher Geschichte: ein Stück von der Hochzeit, aus dem Chor oder aus dem Alltag zu Hause. Ergänzend gibt ein ruhiges klassisches Stück allen Gästen Halt.',
+			},
+			{
+				question: 'Welche Lieder passen zur Urnenbeisetzung?',
+				answer:
+					'Für eine Urnenbeisetzung passen dieselben klassischen, kirchlichen oder persönlichen Stücke wie bei jeder Trauerfeier. In der Halle können zwei bis drei Stücke den Rahmen tragen; an der Urnenstelle draußen genügt meist ein kurzes, ruhiges Stück.',
+			},
+			{
+				question: 'Darf man auf einer Beerdigung Lieder spielen, die nicht nur traurig sind?',
+				answer:
+					'Ja. Viele Familien wählen bewusst ein tröstliches oder helleres Lieblingslied — besonders zum Auszug oder am Ende der Feier. Entscheidend ist, dass es zur verstorbenen Person und zur Stimmung der Familie passt.',
+			},
+			{
+				question: 'Worauf sollte man bei der Liedwahl für eine Beerdigung achten?',
+				answer:
+					'Wichtiger als feste Regeln ist der Bezug zum Menschen. Zwei bis vier Stücke lassen genug Raum für Rede und Stille; bei kirchlichen Trauerfeiern sollte die Auswahl vorab mit der Gemeinde abgestimmt werden.',
 			},
 			{
 				question: 'Kann ein Wunschlied live auf der Viola gespielt werden?',
@@ -838,6 +862,19 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 			]
 		},
 		{
+			"title": "Planungs-Checkliste für Musik auf der Firmenfeier",
+			"body": [
+				"Auf einen Blick für euer Event-Briefing: (1) Anlass & Rolle der Musik festlegen — Empfang, Dinner-Begleitung oder kurzer Konzertmoment; (2) Spielzeiten und Pausen für Reden, Ehrungen und Gänge eintragen; (3) Raumgröße, Gästezahl und Akustik prüfen (akustische Solo-Viola oder abgestimmte Verstärkung); (4) Zugang, Aufbauzeit und feste Kontaktperson für Signale benennen; (5) Wunschlieder oder Weihnachtsrepertoire frühzeitig abstimmen.",
+				"Gerade bei Weihnachtsfeiern im Dezember und Neujahrsempfängen im Januar hilft eine frühe Terminabfrage, auch wenn die finale Menü- oder Redenfolge erst später steht."
+			],
+			"links": [
+				{
+					"label": "Live-Musik für Firmenfeiern anfragen",
+					"href": "/firmenfeiern/"
+				}
+			]
+		},
+		{
 			"title": "Reden, Catering und Musikpausen koordinieren",
 			"body": [
 				"Haltet Begrüßung, Reden, Ehrungen und Moderation im gemeinsamen Ablauf fest. Vereinbart, wann die Musik pausiert und wer das Signal für den nächsten Einsatz gibt. Die Kontaktperson sollte auch bei kurzfristigen Verschiebungen erreichbar sein.",
@@ -899,6 +936,10 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 		"href": "/anfragen/"
 	},
 	"faqs": [
+		{
+			"question": "Welche Musik eignet sich für eine Weihnachtsfeier?",
+			"answer": "Für eine Firmen-Weihnachtsfeier bewährt sich eine Mischung aus bekannten Weihnachtsmelodien als ruhige Instrumentalfassung, klassischer Musik und leichteren modernen Stücken. Zum Empfang und Dinner bleibt die Lautstärke gesprächsfreundlich; nach der Begrüßung kann ein kurzes weihnachtliches Stück als eigener Moment stehen."
+		},
 		{
 			"question": "Wann passt Live-Musik in ein Firmenevent?",
 			"answer": "Mögliche Einsätze sind Empfang, Dinner und ein eigener musikalischer Programmpunkt. Aufgabe und Zeitfenster werden mit dem übrigen Ablauf abgestimmt."
@@ -1056,12 +1097,20 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 	},
 	"faqs": [
 		{
-			"question": "Sind Bratsche und Viola dasselbe?",
-			"answer": "Ja. Bratsche ist die deutsche Bezeichnung für die Viola. Die Geige wird auch Violine genannt."
+			"question": "Sind Geige und Violine das Gleiche?",
+			"answer": "Ja. Geige und Violine sind zwei Bezeichnungen für dasselbe Streichinstrument — genauso wie Bratsche und Viola dasselbe Instrument meinen."
+		},
+		{
+			"question": "Wie heißt das Instrument Viola auf Deutsch?",
+			"answer": "Auf Deutsch heißt die Viola „Bratsche“. Im Orchester, im Musikstudium und international wird meist der Name Viola verwendet; beide Begriffe bezeichnen exakt dasselbe Instrument."
+		},
+		{
+			"question": "Was ist schwerer zu spielen, Geige oder Bratsche?",
+			"answer": "Keine von beiden ist pauschal schwerer. Beide Instrumente verlangen Arbeit an Haltung, Bogenführung, Ton und Intonation. Die Bratsche ist etwas größer und hat weitere Griffabstände, die Geige liegt dafür in einer höheren Lage. Entscheidend sind dein Klangwunsch und eine passende Instrumentengröße."
 		},
 		{
 			"question": "Warum klingt die Bratsche tiefer als die Geige?",
-			"answer": "Die Bratsche ist eine Quinte tiefer gestimmt. Anstelle der hohen E-Saite der Geige hat sie eine tiefe C-Saite."
+			"answer": "Die Bratsche ist eine Quinte tiefer gestimmt (C–G–D–A statt G–D–A–E). Anstelle der hohen E-Saite der Geige hat sie eine tiefe C-Saite."
 		},
 		{
 			"question": "Ist die Bratsche immer größer als die Geige?",
@@ -1069,11 +1118,7 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 		},
 		{
 			"question": "Kann man direkt mit Bratsche beginnen?",
-			"answer": "Der Unterricht kann mit Bratsche beginnen. In einer Probestunde werden Instrumentengröße, Haltung und erste Ziele persönlich besprochen."
-		},
-		{
-			"question": "Ist Bratsche leichter zu lernen als Geige?",
-			"answer": "Eine pauschale Rangfolge hilft bei der Wahl wenig. Beide Instrumente brauchen Arbeit an Haltung, Bogen, Ton und Intonation. Klanginteresse, ein passendes Instrument und regelmäßiges Üben sind hilfreicher für die Entscheidung."
+			"answer": "Der Unterricht kann direkt mit Bratsche beginnen. In einer kostenlosen Probestunde werden Instrumentengröße, Haltung und erste Ziele persönlich besprochen."
 		}
 	]
 },
@@ -1195,26 +1240,39 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 },
 {
 	"slug": "taufmusik-planen",
-	"title": "Musik zur Taufe planen",
-	"shortTitle": "Taufmusik: Ablauf und Stücke",
-	"seoTitle": "Musik zur Taufe planen: Ablauf & Wunschstücke",
-	"seoDescription": "Taufmusik mit Solo-Viola planen: Musikmomente mit der Gemeinde klären, Wunschstücke prüfen und Gesang, Instrumentalmusik sowie Empfang aufeinander abstimmen.",
-	"intent": "Musikalische Wünsche für die Taufe vorbereiten und Einsätze mit Gemeinde, Musikerin und Familie abstimmen.",
+	"title": "Lieder zur Taufe & Taufmusik planen",
+	"shortTitle": "Lieder zur Taufe planen",
+	"seoTitle": "Lieder zur Taufe: Auswahl, Ablauf & Live-Viola",
+	"seoDescription": "Lieder zur Taufe auswählen und mit Gemeinde abstimmen: ruhige Klassik, moderne Wunschstücke, Gesang & Live-Viola für Kirche und Willkommensfest.",
+	"intent": "Passende Lieder zur Taufe auswählen und musikalische Einsätze mit Gemeinde, Musikerin und Familie abstimmen.",
 	"cluster": "Taufe",
 	"serviceSlug": "taufen",
 	"heroImage": "/uploads/_DSC7458.webp",
 	"heroImageAlt": "Kim Marie Borger mit Viola und Bogen, Blick auf das Instrument",
-	"kicker": "Taufe vorbereiten",
-	"lead": "Ein persönliches Lied oder ein Instrumentalstück kann die Taufe musikalisch begleiten. Für die Planung helfen ein abgestimmter Ablauf, eine überschaubare Stückauswahl und eine klare Absprache mit der Gemeinde.",
-	"summary": "Von der ersten Liedidee zum abgestimmten Ablauf: Fragen fürs Taufgespräch, Musikmomente, Wunschstücke und anschließender Empfang.",
+	"kicker": "Lieder zur Taufe",
+	"lead": "Welche Lieder passen zur Taufe — in der Kirche oder beim freien Willkommensfest? Mit einer ruhigen Stückauswahl, einem klaren Ablauf und kurzer Abstimmung mit der Gemeinde entsteht ein persönlicher musikalischer Rahmen.",
+	"summary": "Von der Liedauswahl zum abgestimmten Ablauf: klassische und moderne Lieder zur Taufe, Fragen fürs Taufgespräch, Wunschstücke und Live-Viola.",
 	"keyPoints": [
-		"Die musikalischen Möglichkeiten werden im Taufgespräch geklärt.",
-		"Gemeinsamer Gesang und ein Solo-Instrumentalstück erfüllen unterschiedliche Aufgaben.",
-		"Wunschstücke werden auf Eignung und nötige Vorbereitung geprüft."
+		"Ruhige Klassik, Wiegenlieder und persönliche Wunschlieder tragen auf Solo-Viola besonders gut.",
+		"Die musikalischen Möglichkeiten werden im Taufgespräch mit der Gemeinde geklärt.",
+		"Gemeinsamer Gesang und ein Solo-Instrumentalstück erfüllen unterschiedliche Aufgaben."
 	],
 	"sections": [
 		{
-			"title": "1. Den Rahmen mit der Gemeinde klären",
+			"title": "1. Welche Lieder passen zur Taufe?",
+			"body": [
+				"Für die Taufe bewährt sich eine ruhige, warme Auswahl: Als instrumentale Orientierung auf der Viola kommen zum Beispiel Bachs Air, das Ave Maria oder ein Wiegenlied wie das von Brahms infrage. Daneben wünschen sich viele Familien ein persönliches modernes Lied als Instrumentalfassung, das ihnen für ihr Kind besonders wichtig ist.",
+				"In einer kirchlichen Taufe werden instrumentale Momente oft mit gemeinsamen Taufliedern der Gemeinde kombiniert. Beim freien Willkommensfest seid ihr in der Liedwahl frei — entscheidend ist, dass Melodie, Länge und Stimmung zum jeweiligen Moment passen."
+			],
+			"links": [
+				{
+					"label": "Taufmusik mit Live-Viola kennenlernen",
+					"href": "/taufen/"
+				}
+			]
+		},
+		{
+			"title": "2. Den Rahmen mit der Gemeinde klären",
 			"body": [
 				"Findet die Taufe in einem regulären Gottesdienst oder in einer eigenen Feier statt? Gibt es weitere Taufen am selben Termin? Die Form der Feier bestimmt mit, wie viel Raum für eure musikalischen Wünsche vorhanden ist. Fragt im Taufgespräch nach den vorgesehenen Musikstellen und den zuständigen Ansprechpartner:innen.",
 				"Besprecht auch, welche Kirchenmusik bereits eingeplant ist und wie eine zusätzliche Solo-Viola eingebunden werden kann. Für ein freies Willkommensfest wird der musikalische Ablauf stattdessen mit der gastgebenden und der moderierenden Person abgestimmt."
@@ -1231,7 +1289,7 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 			]
 		},
 		{
-			"title": "2. Musikmomente auswählen, nicht jeden Abschnitt füllen",
+			"title": "3. Musikmomente auswählen, nicht jeden Abschnitt füllen",
 			"body": [
 				"Einzug, ein eigener Moment zum Zuhören und Auszug können mögliche Stellen sein. Welche davon tatsächlich passen, wird mit der Gemeinde vereinbart. Für gesprochene Worte und die Taufhandlung klären wir, wo Stille sinnvoll ist und wo ein Musikeinsatz ausdrücklich vorgesehen wird.",
 				"Haltet die Reihenfolge mit ungefährer Länge der Stücke fest. Eine Kontaktperson gibt das Signal für den Beginn. Wenn sich ein Abschnitt verlängert, hilft diese Absprache mehr als ein Ablauf, der ausschließlich auf feste Uhrzeiten vertraut."
@@ -1244,7 +1302,7 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 			]
 		},
 		{
-			"title": "3. Wunschlied, Gemeindegesang und Instrumentalstück unterscheiden",
+			"title": "4. Wunschlied, Gemeindegesang und Instrumentalstück unterscheiden",
 			"body": [
 				"Wenn alle mitsingen sollen, müssen Liedauswahl und Begleitung mit der Gemeinde geklärt werden. Ein Solo-Stück gibt dagegen einen Moment zum Zuhören. Für die Anfrage sollte deshalb deutlich sein, welche Aufgabe eure Liedidee in der Feier übernehmen soll.",
 				"Für ein persönliches Wunschstück schickt Titel und gewünschte Version. Kim Marie Borger prüft, ob die Melodie für Solo-Viola passt, welche Noten vorliegen und wie viel Vorbereitung nötig ist. Vorhandenes Repertoire ist ohne Aufpreis möglich; zusätzliche Bearbeitung oder neue Notation wird vorab vereinbart."
@@ -1257,7 +1315,7 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 			]
 		},
 		{
-			"title": "4. Spielort, Empfang und Anfrage zusammenbringen",
+			"title": "5. Spielort, Empfang und Anfrage zusammenbringen",
 			"body": [
 				"Klärt mit der Gemeinde den Platz für die Musikerin, Ankunft, Zugang und die vorhandene Hörsituation. Gästezahl, Licht und mögliche Technik werden vorab besprochen. Für die erste Anfrage helfen Datum, Uhrzeit, genaue Adresse, Ablauf, Wunschstücke und die Kontaktperson der Gemeinde.",
 				"Soll nach der Taufe beim Empfang Musik erklingen, wird das als eigener Abschnitt geplant. Nennt den zweiten Ort und die gewünschten Spielzeiten. Anfahrt, Vorbereitung, Wartezeiten und ein möglicher Ortswechsel fließen in den vereinbarten Umfang ein. Bei einem Empfang draußen werden Wetterschutz und eine Alternative abgestimmt."
@@ -1276,8 +1334,9 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 	],
 	"internalLinks": [
 		{
-			"label": "Taufmusik mit Solo-Viola",
-			"href": "/taufen/"
+			"label": "Taufmusik mit Live-Viola",
+			"href": "/taufen/",
+			"note": "Leistungsseite & unverbindliche Anfrage"
 		},
 		{
 			"label": "Musik zur Taufe",
@@ -1569,6 +1628,12 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
       "body": [
         "Für die Zeremonie zählen ausgewählte Musikmomente und ihre Vorbereitung. Ein anschließender Empfang braucht ein weiteres Zeitfenster; beim Dinner kommen Spielblöcke und Redepausen hinzu. Nennt deshalb zuerst die Abschnitte, die ihr musikalisch begleiten möchtet.",
         "Wenn Trauung und Feier an verschiedenen Orten stattfinden, plant den Wechsel mit ein. Auch ein längerer Abstand bis zum Dinner verändert den Zeitraum vor Ort. Erst dieser Ablauf macht den gewünschten Leistungsumfang verständlich."
+      ],
+      "links": [
+        {
+          "label": "Hochzeitsmusik mit Live-Viola im Überblick",
+          "href": "/hochzeiten/"
+        }
       ]
     },
     {
@@ -1619,8 +1684,17 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
   ],
   "internalLinks": [
     {
-      "label": "Leistungsumfang kennenlernen",
-      "href": "/hochzeiten/"
+      "label": "Hochzeitsmusik mit Live-Viola",
+      "href": "/hochzeiten/",
+      "note": "Leistungsseite, Ablauf & Anfrage"
+    },
+    {
+      "label": "Musik im Standesamt planen",
+      "href": "/ratgeber/musik-im-standesamt/"
+    },
+    {
+      "label": "Musik zum Sektempfang",
+      "href": "/hochzeiten/sektempfang/"
     },
     {
       "label": "Hörproben der Viola",

@@ -8,12 +8,12 @@
   "priority": "P1",
   "status": "manual-human-editorial-final-2026-07-29",
   "enabled": true,
-  "seoTitle": "Hochzeitsmusik Düsseldorf | Live-Viola zur Trauung",
-  "seoDescription": "Live-Hochzeitsmusik in Düsseldorf: Solo-Viola für Standesamt, Kirche, freie Trauung und Sektempfang. Hörproben, Wunschstücke und Termin persönlich abstimmen.",
+  "seoTitle": "Hochzeitsmusik Düsseldorf | Musikerin & Live-Viola",
+  "seoDescription": "Musikerin für eure Hochzeit in Düsseldorf: Live-Viola für Standesamt, Kirche, freie Trauung und Sektempfang. Hörproben & Wunschstücke anfragen.",
   "hero": {
     "eyebrow": "Hochzeitsmusik in Düsseldorf",
-    "title": "Live-Musik für eure Hochzeit in Düsseldorf.",
-    "lead": "Ich bin Kim Marie Borger und begleite eure Trauung mit Solo-Viola: vom Einzug bis zum Auszug, auf Wunsch auch beim Sektempfang oder Dinner. Wir wählen die Stücke und Einsätze passend zu eurem Ablauf.",
+    "title": "Hochzeitsmusik in Düsseldorf – Solo-Viola für eure Trauung.",
+    "lead": "Als Musikerin begleite ich eure Hochzeit in Düsseldorf mit Solo-Viola: vom Einzug bis zum Auszug, auf Wunsch auch beim Sektempfang oder Dinner. Wir wählen die Stücke und Einsätze passend zu eurem Ablauf.",
     "badge": "Termin & Wunschmusik persönlich abstimmen"
   },
   "split": {
@@ -30,6 +30,11 @@
           "alt": "Kim Marie Borger spielt Viola auf einer Wiese im Abendlicht"
         },
         "ctas": [
+          {
+            "label": "Musik im Standesamt planen",
+            "link": "/ratgeber/musik-im-standesamt/",
+            "style": "link-line"
+          },
           {
             "label": "Offizielle Hinweise des Standesamts Düsseldorf",
             "link": "https://www.duesseldorf.de/standesamt/heirat/fragen",
@@ -97,6 +102,11 @@
           "alt": "Kim Marie Borger spielt Viola auf einer Wiese im Abendlicht"
         },
         "ctas": [
+          {
+            "label": "Alle Infos zur Hochzeitsmusik",
+            "link": "/hochzeiten/",
+            "style": "link-line"
+          },
           {
             "label": "Kosten und Anfrage-Checkliste",
             "link": "/ratgeber/hochzeitsmusik-kosten/",

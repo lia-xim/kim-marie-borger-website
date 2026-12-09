@@ -8,8 +8,8 @@
   "priority": "P2",
   "status": "rewritten-batch-16-stretched-review-needed",
   "enabled": true,
-  "seoTitle": "Musik zum Sektempfang der Hochzeit | Solo-Viola",
-  "seoDescription": "Solo-Viola beim Sektempfang: Gratulationen, Fotos und Gespräche musikalisch begleiten. Spielzeiten, Standort, Lautstärke und Wunschstücke gemeinsam planen.",
+  "seoTitle": "Musik zum Sektempfang Hochzeit | Live-Viola für den Empfang",
+  "seoDescription": "Live-Musik zum Sektempfang eurer Hochzeit: Solo-Viola für Gratulationen, Fotos und Gespräche. Spielzeiten, Standort und Wunschstücke persönlich abstimmen.",
   "hero": {
     "eyebrow": "Sektempfang",
     "title": "Musik zum Sektempfang, wenn Gratulationen, Fotos und erste Gespräche zusammenkommen.",
@@ -99,6 +99,11 @@
           {
             "label": "Musik für eine freie Trauung",
             "link": "/hochzeiten/musik-freie-trauung/",
+            "style": "link-line"
+          },
+          {
+            "label": "Alle Infos zur Hochzeitsmusik",
+            "link": "/hochzeiten/",
             "style": "link-line"
           }
         ]
