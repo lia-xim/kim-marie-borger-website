@@ -8,6 +8,7 @@
   "priority": "P3",
   "status": "rewritten-batch-16-stretched-review-needed",
   "enabled": true,
+  "noindex": true,
   "seoTitle": "Live Musik Geburtstag Nordrhein-Westfalen | Viola für Feiern",
   "seoDescription": "Live Musik Geburtstag Nordrhein-Westfalen: Solo-Viola für Geburtstag, Dinner, Empfang und Überraschung in Nordrhein-Westfalen. Anfrage kostenlos.",
   "hero": {
@@ -69,7 +70,7 @@
         "lede": "Eine private Feier in Nordrhein-Westfalen mit konkretem Ort in NRW kann mit einem Überraschungsstück beginnen und danach in kurze Sets wechseln, die Gespräche nicht überdecken.",
         "paragraphs": [
           "Wenn das erste Stück im Umfeld von Rheinland eine Überraschung ist, braucht es ein klares Signal von einer Kontaktperson, damit der Einsatz nicht zu früh oder zu spät kommt.",
-          "Wenn nur Nordrhein-Westfalen genannt wird, ist der nächste Schritt immer die konkrete Stadt. Erst danach lassen sich Anfahrt, Dauer und musikalischer Umfang fair planen. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand. "
+          "Wenn nur Nordrhein-Westfalen genannt wird, ist der nächste Schritt immer die konkrete Stadt. Erst danach lassen sich Anfahrt, Dauer und musikalischer Umfang fair planen. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand."
         ],
         "image": {
           "src": "/uploads/mq0uvvd3-20250327-DSC01769.webp",
@@ -111,7 +112,7 @@
       },
       {
         "question": "Welche Orte passen für Live Musik Geburtstag in Nordrhein-Westfalen?",
-        "answer": "Das kann ein Restaurant, Garten, Wohnzimmer, Vereinsraum oder eine kleine Feierlocation im Umfeld von Rheinland, Ruhrgebiet bis Bergisches Land und Münsterland sein. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Ja. Ankunft, Einsatz und erstes Stück stimme ich diskret mit einer Kontaktperson ab, damit der Moment persönlich und ruhig bleibt."
+        "answer": "Das kann ein Restaurant, Garten, Wohnzimmer, Vereinsraum oder eine kleine Feierlocation im Umfeld von Rheinland, Ruhrgebiet bis Bergisches Land und Münsterland sein. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Ankunft, Einsatz und erstes Stück stimme ich diskret mit einer Kontaktperson ab, damit der Moment persönlich und ruhig bleibt."
       },
       {
         "question": "Warum ist die genaue Location in Nordrhein-Westfalen so wichtig?",

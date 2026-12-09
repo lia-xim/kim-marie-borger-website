@@ -63,12 +63,12 @@
         "ctas": [
           {
             "label": "Mehr über Inhalte im Bratschenunterricht",
-            "link": "/unterricht/bratschenunterricht/",
+            "link": "/unterricht/bratsche-unterricht/",
             "style": "link-line"
           },
           {
             "label": "Bratsche lernen als Erwachsene:r",
-            "link": "/unterricht/bratschenunterricht-erwachsene/",
+            "link": "/ratgeber/bratschenunterricht-erwachsene/",
             "style": "link-line"
           }
         ]

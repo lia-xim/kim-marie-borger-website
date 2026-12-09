@@ -8,6 +8,7 @@
   "priority": "P3",
   "status": "rewritten-batch-16-stretched-review-needed",
   "enabled": true,
+  "noindex": true,
   "seoTitle": "Live Musik Firmenevent Rhein-Ruhr | Live-Viola fürs Event",
   "seoDescription": "Live Musik Firmenevent Rhein-Ruhr: Solo-Viola für Empfang, Dinner, Jubiläum und Messe in der Region Rhein-Ruhr. Anfrage kostenlos.",
   "hero": {
@@ -70,7 +71,7 @@
         "lede": "Ein Empfang in der Region Rhein-Ruhr zwischen Rheinland, Ruhrgebiet und mit kurzen Wegen nach Düsseldorf kann mit dezenter Musik starten, während Gäste ankommen, und später mit einem kurzen musikalischen Akzent in Reden oder Dinner übergehen.",
         "paragraphs": [
           "Wenn Reden, Begrüßung und Dinner rund um Rheinland eng getaktet sind, bleibt die Viola bewusst flexibel: wenige starke Einsätze statt dauerhafter Beschallung.",
-          "Wenn Empfang, Dinner und Programmpunkte in verschiedenen Räumen stattfinden, prüfe ich Wechsel und Zeitfenster vorab. So bleibt die Musik präsent, ohne den Ablauf zu blockieren. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand. "
+          "Wenn Empfang, Dinner und Programmpunkte in verschiedenen Räumen stattfinden, prüfe ich Wechsel und Zeitfenster vorab. So bleibt die Musik präsent, ohne den Ablauf zu blockieren. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand."
         ],
         "image": {
           "src": "/uploads/_DSC7402.webp",

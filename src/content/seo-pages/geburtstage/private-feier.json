@@ -20,7 +20,7 @@
     "ctas": [
       {
         "label": "Hörproben im Portfolio",
-        "link": "/portfolio",
+        "link": "/portfolio/",
         "style": "link-line"
       },
       {

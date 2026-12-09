@@ -8,6 +8,7 @@
   "priority": "P2",
   "status": "manual-priority-local-seo-2026-06-22",
   "enabled": true,
+  "noindex": true,
   "seoTitle": "Trauermusik Mönchengladbach | Viola für Abschied",
   "seoDescription": "Trauermusik Mönchengladbach: würdevolle Viola für Trauerfeier und Abschied in Mönchengladbach. Ablauf, Wunschmusik und Preis transparent klären.",
   "hero": {

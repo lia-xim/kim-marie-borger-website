@@ -8,6 +8,7 @@
   "priority": "P3",
   "status": "rewritten-batch-16-stretched-review-needed",
   "enabled": true,
+  "noindex": true,
   "seoTitle": "Taufmusik Rhein-Kreis Neuss | Viola zur Taufe",
   "seoDescription": "Taufmusik Rhein-Kreis Neuss: sanfte Viola für Taufe, Segnung und Familienfeier im Rhein-Kreis Neuss. Anfrage kostenlos.",
   "hero": {
@@ -70,7 +71,7 @@
         "lede": "Eine Taufe im Rhein-Kreis Neuss zwischen Neuss, Dormagen und Meerbusch kann mit einem sanften Einzug beginnen, die Taufhandlung ruhig rahmen und den Auszug oder Empfang warm öffnen.",
         "paragraphs": [
           "Wenn Kirche und Familienfeier zwischen Neuss und Dormagen an verschiedenen Orten stattfinden, klären wir vorher, ob ein einzelner musikalischer Schwerpunkt reicht oder ob ein zweites kurzes Set sinnvoll ist.",
-          "Wenn Anfrage und Feier nur mit Rhein-Kreis Neuss beschrieben sind, frage ich nach Stadt und Adresse, bevor ich Umfang oder Preis nenne; ein Termin in Neuss ist praktisch anders als einer Richtung Dormagen. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand. "
+          "Wenn Anfrage und Feier nur mit Rhein-Kreis Neuss beschrieben sind, frage ich nach Stadt und Adresse, bevor ich Umfang oder Preis nenne; ein Termin in Neuss ist praktisch anders als einer Richtung Dormagen. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand."
         ],
         "image": {
           "src": "/uploads/_DSC7270.webp",
@@ -111,7 +112,7 @@
       },
       {
         "question": "Welche Orte passen für Taufmusik im Rhein-Kreis Neuss?",
-        "answer": "Bei Taufen rund um Neuss, Dormagen und Meerbusch ist wichtig, ob die Musik im Gottesdienst, bei der Segnung oder erst bei der anschließenden Feier gebraucht wird. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Ja. Wenn gewünscht, kläre ich Einsätze, Dauer und Startsignale direkt mit Pfarrer:in, Musiker:in oder freier Rednerin."
+        "answer": "Bei Taufen rund um Neuss, Dormagen und Meerbusch ist wichtig, ob die Musik im Gottesdienst, bei der Segnung oder erst bei der anschließenden Feier gebraucht wird. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Wenn gewünscht, kläre ich Einsätze, Dauer und Startsignale direkt mit Pfarrer:in, Musiker:in oder freier Rednerin."
       },
       {
         "question": "Warum ist die genaue Location im Rhein-Kreis Neuss so wichtig?",

@@ -8,8 +8,8 @@
   "priority": "P3",
   "status": "risk-pass-2026-06-16-review-needed",
   "enabled": true,
-  "seoTitle": "Trauermusik Bonn | Viola für Abschied",
-  "seoDescription": "Trauermusik Bonn: würdevolle Viola für Trauerfeier, Beerdigung und Abschied in Bonn. Schnelle Rückmeldung.",
+  "seoTitle": "Trauermusik Bonn | Solo-Viola für den Abschied",
+  "seoDescription": "Würdevolle Solo-Viola für Trauerfeier, Beerdigung und Abschied am Grab in Bonn. Schnelle Rückmeldung und ruhige Abstimmung mit dem Bestattungshaus.",
   "hero": {
     "eyebrow": "Beerdigung & Trauerfeier in Bonn",
     "title": "Trauermusik in Bonn für einen würdevollen Abschied.",
@@ -43,11 +43,11 @@
       },
       {
         "question": "Was ist in Bonn organisatorisch wichtig?",
-        "answer": "Wichtig sind genaue Adresse, Park- oder Haltemöglichkeit, Etage, Raum, Aufbauplatz und eine Kontaktperson vor Ort.Für einen Termin in Bonn brauche ich die genaue Adresse, den vorgesehenen Musikmoment, den Zugang zum Raum oder Grab und eine erreichbare Kontaktperson. Bei Terminen rund um Rhein, Südstadt und Bad Godesberg plane ich lieber etwas Puffer für Halten, Parken, Stimmen und den Weg zum Raum ein. Diese lokalen Details beeinflussen Timing, Aufbau und die Frage, wie viel Musik sinnvoll ist."
+        "answer": "Wichtig sind genaue Adresse, Park- oder Haltemöglichkeit, Etage, Raum, Aufbauplatz und eine Kontaktperson vor Ort. Für einen Termin in Bonn brauche ich die genaue Adresse, den vorgesehenen Musikmoment, den Zugang zum Raum oder Grab und eine erreichbare Kontaktperson. Bei Terminen rund um Rhein, Südstadt und Bad Godesberg plane ich lieber etwas Puffer für Halten, Parken, Stimmen und den Weg zum Raum ein. Diese lokalen Details beeinflussen Timing, Aufbau und die Frage, wie viel Musik sinnvoll ist."
       },
       {
         "question": "Welche Orte passen für Trauermusik in Bonn?",
-        "answer": "Bei Abschieden rund um Rhein, Südstadt und Bad Godesberg ist wichtig, ob Musik im Raum, am Grab oder als stiller Übergang gebraucht wird. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Ja. Ablauf, Ankunft, Einsätze und Stückauswahl kläre ich gern direkt mit Bestattungshaus, Pfarrer:in oder Trauerredner:in, damit die Familie entlastet ist."
+        "answer": "Bei Abschieden rund um Rhein, Südstadt und Bad Godesberg ist wichtig, ob Musik im Raum, am Grab oder als stiller Übergang gebraucht wird. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Ablauf, Ankunft, Einsätze und Stückauswahl kläre ich gern direkt mit Bestattungshaus, Pfarrer:in oder Trauerredner:in, damit die Familie entlastet ist."
       },
       {
         "question": "Warum ist die genaue Location in Bonn so wichtig?",
@@ -77,7 +77,7 @@
   "contact": {
     "eyebrow": "Trauermusik anfragen",
     "title": "Trauermusik in Bonn anfragen",
-    "lead": "Schreib mir kurz Datum, Uhrzeit, Trauerort, gewünschte Stücke, Kontakt zum Bestattungshaus und der geplante Ablauf. Hilfreich ist auch, ob der Ort eher bei Rhein und Südstadt oder eher außerhalb liegt. Die Anfrage ist kostenlos und unverbindlich; danach klären wir Verfügbarkeit, passenden Umfang und Preisrahmen persönlich.",
+    "lead": "Schreib mir kurz Datum, Uhrzeit, Trauerort, gewünschte Stücke, Kontakt zum Bestattungshaus und den geplanten Ablauf. Hilfreich ist auch, ob der Ort eher bei Rhein und Südstadt oder eher außerhalb liegt. Die Anfrage ist kostenlos und unverbindlich; danach klären wir Verfügbarkeit, passenden Umfang und Preisrahmen persönlich.",
     "checklist": [
       "Bonn",
       "Datum & Ort",
@@ -108,7 +108,7 @@
       },
       {
         "strong": "Absprache",
-        "text": "Eine gute Anfrage nennt Datum, Uhrzeit, Trauerort, gewünschte Stücke, Kontakt zum Bestattungshaus und der geplante Ablauf. Bei Terminen rund um Rhein, Südstadt und Bad Godesberg plane ich lieber etwas Puffer für Halten, Parken, Stimmen und den Weg zum Raum ein. Für ein seriöses Angebot brauche ich nicht nur den Stadtnamen, sondern die konkrete Adresse oder zumindest den Stadtbereich rund um Rhein und Südstadt, weil Anfahrt, Aufbau und Ortswechsel sonst offen bleiben. Wenn gewünscht, kläre ich Ablauf und Einsätze direkt mit Bestattungshaus, Pfarrer:in oder Trauerredner:in, damit die Familie nicht noch eine weitere organisatorische Aufgabe bekommt."
+        "text": "Eine gute Anfrage nennt Datum, Uhrzeit, Trauerort, gewünschte Stücke, Kontakt zum Bestattungshaus und den geplanten Ablauf. Bei Terminen rund um Rhein, Südstadt und Bad Godesberg plane ich lieber etwas Puffer für Halten, Parken, Stimmen und den Weg zum Raum ein. Für ein seriöses Angebot brauche ich nicht nur den Stadtnamen, sondern die konkrete Adresse oder zumindest den Stadtbereich rund um Rhein und Südstadt, weil Anfahrt, Aufbau und Ortswechsel sonst offen bleiben. Wenn gewünscht, kläre ich Ablauf und Einsätze direkt mit Bestattungshaus, Pfarrer:in oder Trauerredner:in, damit die Familie nicht noch eine weitere organisatorische Aufgabe bekommt."
       },
       {
         "strong": "Wunschstück",
@@ -124,12 +124,16 @@
       {
         "rom": "Vorab",
         "title": "Ein Kontakt reicht",
-        "poet": "Datum, Uhrzeit, Trauerort, Ablauf und Wunschstücke genügen für den ersten Schritt. Die Anfrage ist kostenlos; der Preis wird nach Rahmen und Aufwand vereinbart. Wenn Trauerfeier und Grab an verschiedenen Orten liegen, prüfe ich Weg und Zeitfenster vorab. Erst dann lässt sich verlässlich sagen, ob Musik an beiden Stellen sinnvoll möglich ist. "
+        "poet": "Datum, Uhrzeit, Trauerort, Ablauf und Wunschstücke genügen für den ersten Schritt. Die Anfrage ist kostenlos; der Preis wird nach Rahmen und Aufwand vereinbart. Wenn Trauerfeier und Grab an verschiedenen Orten liegen, prüfe ich Weg und Zeitfenster vorab. Erst dann lässt sich verlässlich sagen, ob Musik an beiden Stellen sinnvoll möglich ist.",
+        "linkLabel": "Zusammenarbeit mit Bestattungshäusern",
+        "href": "/fuer-bestattungshaeuser/"
       },
       {
         "rom": "Vor Ort",
         "title": "Pünktlich, still, vorbereitet",
-        "poet": "Ich plane genaue Adresse, Park- oder Haltemöglichkeit, Etage, Raum, Aufbauplatz und eine Kontaktperson vor Ort, damit die Musik in Bonn nicht unter Zeitdruck beginnt und der Abschied ruhig bleibt. Ein Termin nahe Rhein braucht oft andere Zeitpuffer als ein Termin Richtung Südstadt; das beeinflusst Anfahrt, Aufbau und die Frage, wie knapp der Ablauf sein darf."
+        "poet": "Ich plane genaue Adresse, Park- oder Haltemöglichkeit, Etage, Raum, Aufbauplatz und eine Kontaktperson vor Ort, damit die Musik in Bonn nicht unter Zeitdruck beginnt und der Abschied ruhig bleibt. Ein Termin nahe Rhein braucht oft andere Zeitpuffer als ein Termin Richtung Südstadt; das beeinflusst Anfahrt, Aufbau und die Frage, wie knapp der Ablauf sein darf.",
+        "linkLabel": "Musik am Grab",
+        "href": "/beerdigungen/musik-am-grab/"
       }
     ],
     "listLabel": "Mögliche musikalische Momente in Bonn",

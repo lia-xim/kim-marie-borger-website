@@ -8,6 +8,7 @@
   "priority": "P3",
   "status": "rewritten-batch-16-stretched-review-needed",
   "enabled": true,
+  "noindex": true,
   "seoTitle": "Viola Konzert Rhein-Kreis Neuss | Viola für Events",
   "seoDescription": "Viola Konzert Rhein-Kreis Neuss: kuratiertes Viola-Programm für Vernissage, Lesung und Kulturabend im Rhein-Kreis Neuss. Anfrage kostenlos.",
   "hero": {
@@ -70,7 +71,7 @@
         "lede": "Ein Kulturabend im Rhein-Kreis Neuss zwischen Neuss, Dormagen und Meerbusch kann aus einem kurzen kuratierten Block, einer persönlichen Anmoderation und einem offenen Ausklang bestehen.",
         "paragraphs": [
           "Wenn Raum und Publikum im Umfeld von Neuss eher klein sind, funktioniert ein konzentriertes Programm oft stärker als ein zu langer Abend mit zu vielen Stilen.",
-          "Wenn Anfrage und Feier nur mit Rhein-Kreis Neuss beschrieben sind, frage ich nach Stadt und Adresse, bevor ich Umfang oder Preis nenne; ein Termin in Neuss ist praktisch anders als einer Richtung Dormagen. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand. "
+          "Wenn Anfrage und Feier nur mit Rhein-Kreis Neuss beschrieben sind, frage ich nach Stadt und Adresse, bevor ich Umfang oder Preis nenne; ein Termin in Neuss ist praktisch anders als einer Richtung Dormagen. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand."
         ],
         "image": {
           "src": "/uploads/mq0uvva2-20250327-DSC01714.webp",
@@ -111,7 +112,7 @@
       },
       {
         "question": "Welche Orte passen für Viola Konzert im Rhein-Kreis Neuss?",
-        "answer": "Kulturformate rund um Neuss, Dormagen und Meerbusch brauchen ein Programm, das zu Raum, Publikum und Dramaturgie passt, nicht einfach eine lange Liste schöner Stücke. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Ja. Kurze persönliche Anmoderationen können ein Programm zugänglicher machen, ohne den musikalischen Fokus zu verlieren."
+        "answer": "Kulturformate rund um Neuss, Dormagen und Meerbusch brauchen ein Programm, das zu Raum, Publikum und Dramaturgie passt, nicht einfach eine lange Liste schöner Stücke. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Kurze persönliche Anmoderationen können ein Programm zugänglicher machen, ohne den musikalischen Fokus zu verlieren."
       },
       {
         "question": "Warum ist die genaue Location im Rhein-Kreis Neuss so wichtig?",

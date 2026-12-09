@@ -8,6 +8,7 @@
   "priority": "P3",
   "status": "rewritten-batch-16-stretched-review-needed",
   "enabled": true,
+  "noindex": true,
   "seoTitle": "Eventmusik Bergisches Land | Solo-Viola",
   "seoDescription": "Live Musik Firmenevent Bergisches Land: Solo-Viola für Empfang, Dinner, Jubiläum und Messe im Bergischen Land. Anfrage kostenlos.",
   "hero": {
@@ -70,7 +71,7 @@
         "lede": "Ein Empfang im Bergischen Land zwischen Wuppertal, Solingen und Remscheid kann mit dezenter Musik starten, während Gäste ankommen, und später mit einem kurzen musikalischen Akzent in Reden oder Dinner übergehen.",
         "paragraphs": [
           "Wenn Reden, Begrüßung und Dinner rund um Wuppertal eng getaktet sind, bleibt die Viola bewusst flexibel: wenige starke Einsätze statt dauerhafter Beschallung.",
-          "Wenn Empfang, Dinner und Programmpunkte in verschiedenen Räumen stattfinden, prüfe ich Wechsel und Zeitfenster vorab. So bleibt die Musik präsent, ohne den Ablauf zu blockieren. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand. "
+          "Wenn Empfang, Dinner und Programmpunkte in verschiedenen Räumen stattfinden, prüfe ich Wechsel und Zeitfenster vorab. So bleibt die Musik präsent, ohne den Ablauf zu blockieren. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand."
         ],
         "image": {
           "src": "/uploads/_DSC7402.webp",

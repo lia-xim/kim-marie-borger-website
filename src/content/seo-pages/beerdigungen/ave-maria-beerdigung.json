@@ -8,8 +8,8 @@
   "priority": "P2",
   "status": "manual-indexing-strengthened-2026-07-29",
   "enabled": true,
-  "seoTitle": "Ave Maria zur Beerdigung | Fassung für Viola klären",
-  "seoDescription": "Ave Maria bei der Trauerfeier: gewünschtes Werk, passende Solo-Viola-Fassung, Länge und Einsatz mit Familie und Gemeinde abstimmen.",
+  "seoTitle": "Ave Maria zur Beerdigung | Live-Viola für den Abschied",
+  "seoDescription": "Ave Maria bei der Trauerfeier: live auf der Solo-Viola gespielt. Gewünschte Fassung, Länge und den passenden Moment in Ruhe abstimmen.",
   "hero": {
     "eyebrow": "Ave Maria",
     "title": "Ave Maria, ruhig als Solo-Viola geplant.",
@@ -78,7 +78,7 @@
         "ctas": [
           {
             "label": "Trauermusik-Repertoire",
-            "link": "/beerdigungen/trauermusik-repertoire/",
+            "link": "/ratgeber/trauermusik-repertoire/",
             "style": "link-line"
           },
           {
@@ -124,7 +124,7 @@
         "rom": "Ablauf",
         "title": "Zeit zum Zuhören lassen",
         "poet": "Ein Solo-Stück bekommt einen klaren Anfang und Schluss. Ob die volle Fassung oder ein Ausschnitt passt, wird mit dem Ablauf abgestimmt.",
-        "href": "/beerdigungen/trauermusik-buchen/",
+        "href": "/beerdigungen/",
         "linkLabel": "Ablauf und Termin anfragen"
       }
     ],

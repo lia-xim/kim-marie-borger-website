@@ -3,61 +3,651 @@
 	"buildCommand": "npm run build:vercel",
 	"trailingSlash": true,
 	"crons": [
-		{ "path": "/api/contact-retry", "schedule": "0 7 * * *" }
+		{
+			"path": "/api/contact-retry",
+			"schedule": "0 7 * * *"
+		}
 	],
 	"redirects": [
-		{ "source": "/index.html", "destination": "/", "permanent": true },
-		{ "source": "/index-v2.html", "destination": "/", "permanent": true },
-		{ "source": "/kim-marie-borger-viola.html", "destination": "/", "permanent": true },
-		{ "source": "/trauungen.html", "destination": "/hochzeiten/", "permanent": true },
-		{ "source": "/kontakt.html", "destination": "/anfragen/", "permanent": true },
-		{ "source": "/anfragen.html", "destination": "/anfragen/", "permanent": true },
-		{ "source": "/beerdigungen.html", "destination": "/beerdigungen/", "permanent": true },
-		{ "source": "/firmenfeiern.html", "destination": "/firmenfeiern/", "permanent": true },
-		{ "source": "/geburtstage.html", "destination": "/geburtstage/", "permanent": true },
-		{ "source": "/hochzeiten.html", "destination": "/hochzeiten/", "permanent": true },
-		{ "source": "/konzerte.html", "destination": "/konzerte/", "permanent": true },
-		{ "source": "/leistungen.html", "destination": "/leistungen/", "permanent": true },
-		{ "source": "/portfolio.html", "destination": "/portfolio/", "permanent": true },
-		{ "source": "/taufen.html", "destination": "/taufen/", "permanent": true },
-		{ "source": "/ueber-mich.html", "destination": "/ueber-mich/", "permanent": true },
-		{ "source": "/unterricht.html", "destination": "/unterricht/", "permanent": true }
+		{
+			"source": "/index.html",
+			"destination": "/",
+			"permanent": true
+		},
+		{
+			"source": "/index-v2.html",
+			"destination": "/",
+			"permanent": true
+		},
+		{
+			"source": "/kim-marie-borger-viola.html",
+			"destination": "/",
+			"permanent": true
+		},
+		{
+			"source": "/trauungen.html",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/kontakt.html",
+			"destination": "/anfragen/",
+			"permanent": true
+		},
+		{
+			"source": "/anfragen.html",
+			"destination": "/anfragen/",
+			"permanent": true
+		},
+		{
+			"source": "/beerdigungen.html",
+			"destination": "/beerdigungen/",
+			"permanent": true
+		},
+		{
+			"source": "/firmenfeiern.html",
+			"destination": "/firmenfeiern/",
+			"permanent": true
+		},
+		{
+			"source": "/geburtstage.html",
+			"destination": "/geburtstage/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten.html",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/konzerte.html",
+			"destination": "/konzerte/",
+			"permanent": true
+		},
+		{
+			"source": "/leistungen.html",
+			"destination": "/leistungen/",
+			"permanent": true
+		},
+		{
+			"source": "/portfolio.html",
+			"destination": "/portfolio/",
+			"permanent": true
+		},
+		{
+			"source": "/taufen.html",
+			"destination": "/taufen/",
+			"permanent": true
+		},
+		{
+			"source": "/ueber-mich.html",
+			"destination": "/ueber-mich/",
+			"permanent": true
+		},
+		{
+			"source": "/unterricht.html",
+			"destination": "/unterricht/",
+			"permanent": true
+		},
+		{
+			"source": "/beerdigungen/musik-beerdigung/",
+			"destination": "/beerdigungen/",
+			"permanent": true
+		},
+		{
+			"source": "/beerdigungen/musik-trauerfeier/",
+			"destination": "/beerdigungen/",
+			"permanent": true
+		},
+		{
+			"source": "/beerdigungen/musik-bestattung/",
+			"destination": "/beerdigungen/",
+			"permanent": true
+		},
+		{
+			"source": "/beerdigungen/musik-abschied/",
+			"destination": "/beerdigungen/",
+			"permanent": true
+		},
+		{
+			"source": "/beerdigungen/musik-letzter-abschied/",
+			"destination": "/beerdigungen/",
+			"permanent": true
+		},
+		{
+			"source": "/beerdigungen/live-musik-beerdigung/",
+			"destination": "/beerdigungen/",
+			"permanent": true
+		},
+		{
+			"source": "/beerdigungen/live-musik-trauerfeier/",
+			"destination": "/beerdigungen/",
+			"permanent": true
+		},
+		{
+			"source": "/beerdigungen/instrumentalmusik-trauerfeier/",
+			"destination": "/beerdigungen/",
+			"permanent": true
+		},
+		{
+			"source": "/beerdigungen/musikerin-trauerfeier/",
+			"destination": "/beerdigungen/",
+			"permanent": true
+		},
+		{
+			"source": "/beerdigungen/trauermusikerin/",
+			"destination": "/beerdigungen/",
+			"permanent": true
+		},
+		{
+			"source": "/beerdigungen/trauermusik-buchen/",
+			"destination": "/beerdigungen/",
+			"permanent": true
+		},
+		{
+			"source": "/beerdigungen/viola-beerdigung/",
+			"destination": "/beerdigungen/",
+			"permanent": true
+		},
+		{
+			"source": "/beerdigungen/geige-beerdigung/",
+			"destination": "/beerdigungen/",
+			"permanent": true
+		},
+		{
+			"source": "/beerdigungen/trauermusik-repertoire/",
+			"destination": "/ratgeber/trauermusik-repertoire/",
+			"permanent": true
+		},
+		{
+			"source": "/unterricht/bratsche-lernen/",
+			"destination": "/unterricht/bratsche-unterricht/",
+			"permanent": true
+		},
+		{
+			"source": "/unterricht/bratschenunterricht/",
+			"destination": "/unterricht/bratsche-unterricht/",
+			"permanent": true
+		},
+		{
+			"source": "/unterricht/musikunterricht-bratsche/",
+			"destination": "/unterricht/bratsche-unterricht/",
+			"permanent": true
+		},
+		{
+			"source": "/unterricht/musikunterricht-viola/",
+			"destination": "/unterricht/bratsche-unterricht/",
+			"permanent": true
+		},
+		{
+			"source": "/unterricht/viola-lernen/",
+			"destination": "/unterricht/bratsche-unterricht/",
+			"permanent": true
+		},
+		{
+			"source": "/unterricht/viola-unterricht/",
+			"destination": "/unterricht/bratsche-unterricht/",
+			"permanent": true
+		},
+		{
+			"source": "/unterricht/geige-lernen/",
+			"destination": "/unterricht/",
+			"permanent": true
+		},
+		{
+			"source": "/unterricht/geige-unterricht/",
+			"destination": "/unterricht/",
+			"permanent": true
+		},
+		{
+			"source": "/unterricht/geigenunterricht/",
+			"destination": "/unterricht/",
+			"permanent": true
+		},
+		{
+			"source": "/unterricht/musikunterricht-geige/",
+			"destination": "/unterricht/",
+			"permanent": true
+		},
+		{
+			"source": "/unterricht/bratschenunterricht-erwachsene/",
+			"destination": "/ratgeber/bratschenunterricht-erwachsene/",
+			"permanent": true
+		},
+		{
+			"source": "/firmenfeiern/musik-firmenfeier/",
+			"destination": "/firmenfeiern/",
+			"permanent": true
+		},
+		{
+			"source": "/firmenfeiern/musik-firmenempfang/",
+			"destination": "/firmenfeiern/",
+			"permanent": true
+		},
+		{
+			"source": "/firmenfeiern/musik-kundenempfang/",
+			"destination": "/firmenfeiern/",
+			"permanent": true
+		},
+		{
+			"source": "/firmenfeiern/musik-business-event/",
+			"destination": "/firmenfeiern/",
+			"permanent": true
+		},
+		{
+			"source": "/firmenfeiern/musik-networking-event/",
+			"destination": "/firmenfeiern/",
+			"permanent": true
+		},
+		{
+			"source": "/firmenfeiern/eventmusikerin/",
+			"destination": "/firmenfeiern/",
+			"permanent": true
+		},
+		{
+			"source": "/firmenfeiern/musikerin-firmenevent/",
+			"destination": "/firmenfeiern/",
+			"permanent": true
+		},
+		{
+			"source": "/firmenfeiern/live-musik-firmenevent/",
+			"destination": "/firmenfeiern/",
+			"permanent": true
+		},
+		{
+			"source": "/firmenfeiern/hintergrundmusik-firmenevent/",
+			"destination": "/firmenfeiern/",
+			"permanent": true
+		},
+		{
+			"source": "/firmenfeiern/instrumentalmusik-firmenevent/",
+			"destination": "/firmenfeiern/",
+			"permanent": true
+		},
+		{
+			"source": "/firmenfeiern/streichmusik-firmenevent/",
+			"destination": "/firmenfeiern/",
+			"permanent": true
+		},
+		{
+			"source": "/firmenfeiern/viola-firmenevent/",
+			"destination": "/firmenfeiern/",
+			"permanent": true
+		},
+		{
+			"source": "/firmenfeiern/geige-firmenevent/",
+			"destination": "/firmenfeiern/",
+			"permanent": true
+		},
+		{
+			"source": "/geburtstage/musikalisches-geschenk-geburtstag/",
+			"destination": "/ratgeber/live-musik-geburtstagsgeschenk/",
+			"permanent": true
+		},
+		{
+			"source": "/geburtstage/musik-gartenfest/",
+			"destination": "/ratgeber/live-musik-gartenfest-planen/",
+			"permanent": true
+		},
+		{
+			"source": "/geburtstage/musik-gartenfeier/",
+			"destination": "/ratgeber/live-musik-gartenfest-planen/",
+			"permanent": true
+		},
+		{
+			"source": "/geburtstage/live-musik-geburtstag/",
+			"destination": "/geburtstage/",
+			"permanent": true
+		},
+		{
+			"source": "/geburtstage/musikerin-geburtstag/",
+			"destination": "/geburtstage/",
+			"permanent": true
+		},
+		{
+			"source": "/geburtstage/musik-familienfeier/",
+			"destination": "/geburtstage/",
+			"permanent": true
+		},
+		{
+			"source": "/geburtstage/hintergrundmusik-geburtstag/",
+			"destination": "/geburtstage/",
+			"permanent": true
+		},
+		{
+			"source": "/geburtstage/instrumentalmusik-geburtstag/",
+			"destination": "/geburtstage/",
+			"permanent": true
+		},
+		{
+			"source": "/geburtstage/streichmusik-geburtstag/",
+			"destination": "/geburtstage/",
+			"permanent": true
+		},
+		{
+			"source": "/geburtstage/viola-geburtstag/",
+			"destination": "/geburtstage/",
+			"permanent": true
+		},
+		{
+			"source": "/geburtstage/geige-geburtstag/",
+			"destination": "/geburtstage/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/musik-standesamt/",
+			"destination": "/ratgeber/musik-im-standesamt/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/musik-unterschrift-standesamt/",
+			"destination": "/ratgeber/musik-im-standesamt/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/musik-kirchliche-trauung/",
+			"destination": "/ratgeber/musik-kirchliche-trauung-planen/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/hochzeitsmusik-buchen/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/live-musik-hochzeit/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/hochzeitsmusikerin/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/musikerin-hochzeit/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/instrumentalmusik-hochzeit/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/live-instrumentalmusik-hochzeit/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/musik-zur-trauung/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/musik-waehrend-trauung/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/musik-ja-wort/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/musik-nach-ja-wort/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/musik-hochzeitszeremonie/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/musik-hochzeitsempfang/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/musik-brautpaar/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/hochzeitsfeier/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/dinnermusik-hochzeit/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/hintergrundmusik-hochzeit/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/dezente-hochzeitsmusik/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/emotionale-hochzeitsmusik/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/romantische-hochzeitsmusik/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/klassische-musik-hochzeit/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/moderne-hochzeitsmusik/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/live-musik-hochzeit-buchen/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/solo-musikerin-hochzeit/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/streicherin-hochzeit/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/bratsche-hochzeit/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/viola-hochzeit/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/geige-hochzeit/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/hochzeiten/geigerin-hochzeit/",
+			"destination": "/hochzeiten/",
+			"permanent": true
+		},
+		{
+			"source": "/taufen/geige-taufe/",
+			"destination": "/taufen/",
+			"permanent": true
+		},
+		{
+			"source": "/taufen/viola-taufe/",
+			"destination": "/taufen/",
+			"permanent": true
+		},
+		{
+			"source": "/taufen/live-musik-taufe/",
+			"destination": "/taufen/",
+			"permanent": true
+		},
+		{
+			"source": "/taufen/musikerin-taufe/",
+			"destination": "/taufen/",
+			"permanent": true
+		},
+		{
+			"source": "/taufen/instrumentalmusik-taufe/",
+			"destination": "/taufen/",
+			"permanent": true
+		},
+		{
+			"source": "/taufen/streichmusik-taufe/",
+			"destination": "/taufen/",
+			"permanent": true
+		},
+		{
+			"source": "/taufen/sanfte-musik-taufe/",
+			"destination": "/taufen/",
+			"permanent": true
+		},
+		{
+			"source": "/taufen/emotionale-musik-taufe/",
+			"destination": "/taufen/",
+			"permanent": true
+		},
+		{
+			"source": "/taufen/klassische-musik-taufe/",
+			"destination": "/taufen/",
+			"permanent": true
+		},
+		{
+			"source": "/taufen/moderne-musik-taufe/",
+			"destination": "/taufen/",
+			"permanent": true
+		},
+		{
+			"source": "/taufen/musik-kirche-taufe/",
+			"destination": "/taufen/",
+			"permanent": true
+		},
+		{
+			"source": "/taufen/musik-gottesdienst-taufe/",
+			"destination": "/taufen/",
+			"permanent": true
+		},
+		{
+			"source": "/taufen/kirchliche-feier/",
+			"destination": "/taufen/",
+			"permanent": true
+		},
+		{
+			"source": "/konzerte/viola-konzert/",
+			"destination": "/konzerte/",
+			"permanent": true
+		},
+		{
+			"source": "/konzerte/live-musik-konzert/",
+			"destination": "/konzerte/",
+			"permanent": true
+		},
+		{
+			"source": "/konzerte/live-musik-event/",
+			"destination": "/konzerte/",
+			"permanent": true
+		},
+		{
+			"source": "/konzerte/klassische-musik-event/",
+			"destination": "/konzerte/",
+			"permanent": true
+		},
+		{
+			"source": "/konzerte/musik-kulturabend/",
+			"destination": "/konzerte/",
+			"permanent": true
+		}
 	],
 	"headers": [
 		{
 			"source": "/(.*)",
 			"headers": [
-				{ "key": "X-Content-Type-Options", "value": "nosniff" },
-				{ "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-				{ "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" },
-				{ "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains; preload" },
-				{ "key": "X-Frame-Options", "value": "SAMEORIGIN" }
+				{
+					"key": "X-Content-Type-Options",
+					"value": "nosniff"
+				},
+				{
+					"key": "Referrer-Policy",
+					"value": "strict-origin-when-cross-origin"
+				},
+				{
+					"key": "Permissions-Policy",
+					"value": "camera=(), microphone=(), geolocation=()"
+				},
+				{
+					"key": "Strict-Transport-Security",
+					"value": "max-age=63072000; includeSubDomains; preload"
+				},
+				{
+					"key": "X-Frame-Options",
+					"value": "SAMEORIGIN"
+				}
 			]
 		},
 		{
 			"source": "/admin/(.*)",
 			"headers": [
-				{ "key": "X-Robots-Tag", "value": "noindex, nofollow" },
-				{ "key": "Cache-Control", "value": "no-store" }
+				{
+					"key": "X-Robots-Tag",
+					"value": "noindex, nofollow"
+				},
+				{
+					"key": "Cache-Control",
+					"value": "no-store"
+				}
 			]
 		},
 		{
 			"source": "/tina-island/(.*)",
 			"headers": [
-				{ "key": "X-Robots-Tag", "value": "noindex, nofollow" },
-				{ "key": "Cache-Control", "value": "no-store" }
+				{
+					"key": "X-Robots-Tag",
+					"value": "noindex, nofollow"
+				},
+				{
+					"key": "Cache-Control",
+					"value": "no-store"
+				}
 			]
 		},
 		{
 			"source": "/api/(.*)",
 			"headers": [
-				{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+				{
+					"key": "X-Robots-Tag",
+					"value": "noindex, nofollow"
+				}
 			]
 		},
 		{
 			"source": "/uploads/(.*)",
 			"headers": [
-				{ "key": "Cache-Control", "value": "public, max-age=2592000, stale-while-revalidate=86400" }
+				{
+					"key": "Cache-Control",
+					"value": "public, max-age=2592000, stale-while-revalidate=86400"
+				}
 			]
 		}
 	]

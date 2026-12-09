@@ -8,6 +8,7 @@
   "priority": "P2",
   "status": "manual-local-hold-for-evidence-2026-07-29",
   "enabled": true,
+  "noindex": true,
   "seoTitle": "Live Musik Firmenevent Leverkusen | Viola fürs Event",
   "seoDescription": "Live Musik Firmenevent Leverkusen: Solo-Viola für Empfang, Dinner und Business-Event in Leverkusen. Ablauf, Wunschmusik und Preis transparent klären.",
   "hero": {

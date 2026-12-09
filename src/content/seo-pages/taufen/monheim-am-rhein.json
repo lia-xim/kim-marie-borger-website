@@ -8,6 +8,7 @@
   "priority": "P3",
   "status": "rewritten-batch-16-stretched-review-needed",
   "enabled": true,
+  "noindex": true,
   "seoTitle": "Taufmusik Monheim am Rhein | Viola zur Taufe",
   "seoDescription": "Taufmusik Monheim am Rhein: sanfte Viola für Taufe, Segnung und Familienfeier in Monheim am Rhein. Anfrage kostenlos.",
   "hero": {
@@ -26,7 +27,7 @@
         "paragraphs": [
           "Typische Rahmen sind Kirche, Kapelle, Gemeindehaus, Garten, Familienrestaurant oder privater Feierort. Das kann eine Kirche, Kapelle, ein Gemeindehaus, ein Garten oder eine Familienfeier im Umfeld von Rheinpromenade, Altstadt und Baumberg sein. Je nach Ort ist entscheidend, ob Musik sammelt, einen einzelnen Moment trägt oder über mehrere kurze Sets Atmosphäre schafft.",
           "Ich kläre vorab nicht nur Stücke, sondern auch praktische Punkte: genaue Adresse, Park- oder Haltemöglichkeit, Etage, Raum, Aufbauplatz und eine Kontaktperson vor Ort. Bei Terminen rund um Rheinpromenade, Altstadt und Baumberg plane ich lieber etwas Puffer für Halten, Parken, Stimmen und den Weg zum Raum ein.",
-          "Vorab klären wir deshalb Raum, Ablauf, Startsignale, Wunschmusik und einen möglichen Wechsel zur Familienfeier. "
+          "Vorab klären wir deshalb Raum, Ablauf, Startsignale, Wunschmusik und einen möglichen Wechsel zur Familienfeier."
         ],
         "image": {
           "src": "/uploads/_DSC7270.webp",
@@ -70,7 +71,7 @@
         "lede": "Eine Taufe in Monheim am Rhein rund um Rheinpromenade und Altstadt kann mit einem sanften Einzug beginnen, die Taufhandlung ruhig rahmen und den Auszug oder Empfang warm öffnen.",
         "paragraphs": [
           "Wenn Kirche und Familienfeier zwischen Rheinpromenade und Altstadt an verschiedenen Orten stattfinden, klären wir vorher, ob ein einzelner musikalischer Schwerpunkt reicht oder ob ein zweites kurzes Set sinnvoll ist.",
-          "Wenn Taufe und Familienfeier an verschiedenen Orten stattfinden, prüfe ich Weg und Zeitfenster vorab. Erst dann lässt sich sagen, ob ein zweiter musikalischer Einsatz sinnvoll ist. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand. "
+          "Wenn Taufe und Familienfeier an verschiedenen Orten stattfinden, prüfe ich Weg und Zeitfenster vorab. Erst dann lässt sich sagen, ob ein zweiter musikalischer Einsatz sinnvoll ist. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand."
         ],
         "image": {
           "src": "/uploads/_DSC7270.webp",
@@ -107,11 +108,11 @@
       },
       {
         "question": "Was ist in Monheim am Rhein organisatorisch wichtig?",
-        "answer": "Wichtig sind genaue Adresse, Park- oder Haltemöglichkeit, Etage, Raum, Aufbauplatz und eine Kontaktperson vor Ort.Für einen Termin in Monheim am Rhein brauche ich die genaue Adresse, den Ablauf von Taufe oder Segnung und die vorgesehenen Musikmomente. Bei Terminen rund um Rheinpromenade, Altstadt und Baumberg plane ich lieber etwas Puffer für Halten, Parken, Stimmen und den Weg zum Raum ein. Diese lokalen Details beeinflussen Timing, Aufbau und die Frage, wie viel Musik sinnvoll ist."
+        "answer": "Wichtig sind genaue Adresse, Park- oder Haltemöglichkeit, Etage, Raum, Aufbauplatz und eine Kontaktperson vor Ort. Für einen Termin in Monheim am Rhein brauche ich die genaue Adresse, den Ablauf von Taufe oder Segnung und die vorgesehenen Musikmomente. Bei Terminen rund um Rheinpromenade, Altstadt und Baumberg plane ich lieber etwas Puffer für Halten, Parken, Stimmen und den Weg zum Raum ein. Diese lokalen Details beeinflussen Timing, Aufbau und die Frage, wie viel Musik sinnvoll ist."
       },
       {
         "question": "Welche Orte passen für Taufmusik in Monheim am Rhein?",
-        "answer": "Das kann eine Kirche, Kapelle, ein Gemeindehaus, ein Garten oder eine Familienfeier im Umfeld von Rheinpromenade, Altstadt und Baumberg sein. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Ja. Wenn gewünscht, kläre ich Einsätze, Dauer und Startsignale direkt mit Pfarrer:in, Musiker:in oder freier Rednerin."
+        "answer": "Das kann eine Kirche, Kapelle, ein Gemeindehaus, ein Garten oder eine Familienfeier im Umfeld von Rheinpromenade, Altstadt und Baumberg sein. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Wenn gewünscht, kläre ich Einsätze, Dauer und Startsignale direkt mit Pfarrer:in, Musiker:in oder freier Rednerin."
       },
       {
         "question": "Warum ist die genaue Location in Monheim am Rhein so wichtig?",
@@ -189,7 +190,7 @@
         "text": "Die Anfrage ist kostenlos. Der Preis richtet sich nach Dauer, Ort, Vorbereitung, Wunschmusik, Anfahrt und Aufwand - nicht nach einem pauschalen Versprechen."
       }
     ],
-    "footnote": "Für Monheim am Rhein sind besonders genaue Adresse, Park- oder Haltemöglichkeit, Etage, Raum, Aufbauplatz und eine Kontaktperson vor Ort hilfreich. "
+    "footnote": "Für Monheim am Rhein sind besonders genaue Adresse, Park- oder Haltemöglichkeit, Etage, Raum, Aufbauplatz und eine Kontaktperson vor Ort hilfreich."
   },
   "elegy": {
     "passages": []

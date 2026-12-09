@@ -8,6 +8,7 @@
   "priority": "P3",
   "status": "rewritten-batch-16-stretched-review-needed",
   "enabled": true,
+  "noindex": true,
   "seoTitle": "Taufmusik Hagen | Viola zur Taufe",
   "seoDescription": "Taufmusik Hagen: sanfte Viola für Taufe, Segnung und Familienfeier in Hagen. Anfrage kostenlos.",
   "hero": {
@@ -26,7 +27,7 @@
         "paragraphs": [
           "Typische Rahmen sind Kirche, Kapelle, Gemeindehaus, Garten, Familienrestaurant oder privater Feierort. Familienfeiern zur Taufe brauchen eine ruhige Abstimmung, besonders wenn Kirche und Feierort im Umfeld von Hohenlimburg, Volmetal und Ruhrgebiet getrennt sind. Je nach Ort ist entscheidend, ob Musik sammelt, einen einzelnen Moment trägt oder über mehrere kurze Sets Atmosphäre schafft.",
           "Ich kläre vorab nicht nur Stücke, sondern auch praktische Punkte: genaue Adresse, Park- oder Haltemöglichkeit, Etage, Raum, Aufbauplatz und eine Kontaktperson vor Ort. Bei Terminen rund um Hohenlimburg, Volmetal und Ruhrgebiet plane ich lieber etwas Puffer für Halten, Parken, Stimmen und den Weg zum Raum ein.",
-          "Vorab klären wir deshalb Raum, Ablauf, Startsignale, Wunschmusik und einen möglichen Wechsel zur Familienfeier. "
+          "Vorab klären wir deshalb Raum, Ablauf, Startsignale, Wunschmusik und einen möglichen Wechsel zur Familienfeier."
         ],
         "image": {
           "src": "/uploads/_DSC7270.webp",
@@ -70,7 +71,7 @@
         "lede": "Eine Taufe in Hagen rund um Hohenlimburg und Volmetal kann mit einem sanften Einzug beginnen, die Taufhandlung ruhig rahmen und den Auszug oder Empfang warm öffnen.",
         "paragraphs": [
           "Wenn Kirche und Familienfeier zwischen Hohenlimburg und Volmetal an verschiedenen Orten stattfinden, klären wir vorher, ob ein einzelner musikalischer Schwerpunkt reicht oder ob ein zweites kurzes Set sinnvoll ist.",
-          "Wenn Taufe und Familienfeier an verschiedenen Orten stattfinden, prüfe ich Weg und Zeitfenster vorab. Erst dann lässt sich sagen, ob ein zweiter musikalischer Einsatz sinnvoll ist. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand. "
+          "Wenn Taufe und Familienfeier an verschiedenen Orten stattfinden, prüfe ich Weg und Zeitfenster vorab. Erst dann lässt sich sagen, ob ein zweiter musikalischer Einsatz sinnvoll ist. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand."
         ],
         "image": {
           "src": "/uploads/_DSC7270.webp",
@@ -107,11 +108,11 @@
       },
       {
         "question": "Was ist in Hagen organisatorisch wichtig?",
-        "answer": "Wichtig sind genaue Adresse, Park- oder Haltemöglichkeit, Etage, Raum, Aufbauplatz und eine Kontaktperson vor Ort.Für einen Termin in Hagen brauche ich die genaue Adresse, den Ablauf von Taufe oder Segnung und die vorgesehenen Musikmomente. Bei Terminen rund um Hohenlimburg, Volmetal und Ruhrgebiet plane ich lieber etwas Puffer für Halten, Parken, Stimmen und den Weg zum Raum ein. Diese lokalen Details beeinflussen Timing, Aufbau und die Frage, wie viel Musik sinnvoll ist."
+        "answer": "Wichtig sind genaue Adresse, Park- oder Haltemöglichkeit, Etage, Raum, Aufbauplatz und eine Kontaktperson vor Ort. Für einen Termin in Hagen brauche ich die genaue Adresse, den Ablauf von Taufe oder Segnung und die vorgesehenen Musikmomente. Bei Terminen rund um Hohenlimburg, Volmetal und Ruhrgebiet plane ich lieber etwas Puffer für Halten, Parken, Stimmen und den Weg zum Raum ein. Diese lokalen Details beeinflussen Timing, Aufbau und die Frage, wie viel Musik sinnvoll ist."
       },
       {
         "question": "Welche Orte passen für Taufmusik in Hagen?",
-        "answer": "Familienfeiern zur Taufe brauchen eine ruhige Abstimmung, besonders wenn Kirche und Feierort im Umfeld von Hohenlimburg, Volmetal und Ruhrgebiet getrennt sind. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Ja. Wenn gewünscht, kläre ich Einsätze, Dauer und Startsignale direkt mit Pfarrer:in, Musiker:in oder freier Rednerin."
+        "answer": "Familienfeiern zur Taufe brauchen eine ruhige Abstimmung, besonders wenn Kirche und Feierort im Umfeld von Hohenlimburg, Volmetal und Ruhrgebiet getrennt sind. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Wenn gewünscht, kläre ich Einsätze, Dauer und Startsignale direkt mit Pfarrer:in, Musiker:in oder freier Rednerin."
       },
       {
         "question": "Warum ist die genaue Location in Hagen so wichtig?",
@@ -189,7 +190,7 @@
         "text": "Die Anfrage ist kostenlos. Der Preis richtet sich nach Dauer, Ort, Vorbereitung, Wunschmusik, Anfahrt und Aufwand - nicht nach einem pauschalen Versprechen."
       }
     ],
-    "footnote": "Für Hagen sind besonders genaue Adresse, Park- oder Haltemöglichkeit, Etage, Raum, Aufbauplatz und eine Kontaktperson vor Ort hilfreich. "
+    "footnote": "Für Hagen sind besonders genaue Adresse, Park- oder Haltemöglichkeit, Etage, Raum, Aufbauplatz und eine Kontaktperson vor Ort hilfreich."
   },
   "elegy": {
     "passages": []

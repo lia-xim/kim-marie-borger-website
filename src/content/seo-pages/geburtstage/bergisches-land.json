@@ -8,6 +8,7 @@
   "priority": "P3",
   "status": "rewritten-batch-16-stretched-review-needed",
   "enabled": true,
+  "noindex": true,
   "seoTitle": "Live Musik Geburtstag Bergisches Land | Viola für Feiern",
   "seoDescription": "Live Musik Geburtstag Bergisches Land: Solo-Viola für Geburtstag, Dinner, Empfang und Überraschung im Bergischen Land. Anfrage kostenlos.",
   "hero": {
@@ -69,7 +70,7 @@
         "lede": "Eine private Feier im Bergischen Land zwischen Wuppertal, Solingen und Remscheid kann mit einem Überraschungsstück beginnen und danach in kurze Sets wechseln, die Gespräche nicht überdecken.",
         "paragraphs": [
           "Wenn das erste Stück im Umfeld von Wuppertal eine Überraschung ist, braucht es ein klares Signal von einer Kontaktperson, damit der Einsatz nicht zu früh oder zu spät kommt.",
-          "Wenn Überraschung, Empfang und Feier an verschiedenen Stellen stattfinden, klären wir Weg und Startsignal vorab. So beginnt die Musik im richtigen Moment. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand. "
+          "Wenn Überraschung, Empfang und Feier an verschiedenen Stellen stattfinden, klären wir Weg und Startsignal vorab. So beginnt die Musik im richtigen Moment. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand."
         ],
         "image": {
           "src": "/uploads/mq0uvvd3-20250327-DSC01769.webp",
@@ -111,7 +112,7 @@
       },
       {
         "question": "Welche Orte passen für Live Musik Geburtstag im Bergischen Land?",
-        "answer": "Bei Geburtstagen ist der Raum oft persönlicher als bei größeren Events; im Umfeld von Wuppertal, Solingen und Remscheid plane ich deshalb eher nah und flexibel. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Ja. Ankunft, Einsatz und erstes Stück stimme ich diskret mit einer Kontaktperson ab, damit der Moment persönlich und ruhig bleibt."
+        "answer": "Bei Geburtstagen ist der Raum oft persönlicher als bei größeren Events; im Umfeld von Wuppertal, Solingen und Remscheid plane ich deshalb eher nah und flexibel. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Ankunft, Einsatz und erstes Stück stimme ich diskret mit einer Kontaktperson ab, damit der Moment persönlich und ruhig bleibt."
       },
       {
         "question": "Warum ist die genaue Location im Bergischen Land so wichtig?",

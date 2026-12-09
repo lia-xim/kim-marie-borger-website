@@ -8,6 +8,7 @@
   "priority": "P3",
   "status": "rewritten-batch-16-stretched-review-needed",
   "enabled": true,
+  "noindex": true,
   "seoTitle": "Trauermusik Rhein-Kreis Neuss | Viola für Abschied",
   "seoDescription": "Trauermusik Rhein-Kreis Neuss: würdevolle Viola für Trauerfeier, Beerdigung und Abschied im Rhein-Kreis Neuss. Schnelle Rückmeldung.",
   "hero": {
@@ -47,7 +48,7 @@
       },
       {
         "question": "Welche Orte passen für Trauermusik im Rhein-Kreis Neuss?",
-        "answer": "Trauermusik braucht hier weniger Show als Verlässlichkeit: Ort, Einsatz und Länge müssen im Umfeld von Neuss, Dormagen und Meerbusch ruhig abgestimmt sein. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Ja. Ablauf, Ankunft, Einsätze und Stückauswahl kläre ich gern direkt mit Bestattungshaus, Pfarrer:in oder Trauerredner:in, damit die Familie entlastet ist."
+        "answer": "Trauermusik braucht hier weniger Show als Verlässlichkeit: Ort, Einsatz und Länge müssen im Umfeld von Neuss, Dormagen und Meerbusch ruhig abgestimmt sein. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Ablauf, Ankunft, Einsätze und Stückauswahl kläre ich gern direkt mit Bestattungshaus, Pfarrer:in oder Trauerredner:in, damit die Familie entlastet ist."
       },
       {
         "question": "Warum ist die genaue Location im Rhein-Kreis Neuss so wichtig?",

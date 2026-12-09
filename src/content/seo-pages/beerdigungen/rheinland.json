@@ -8,6 +8,7 @@
   "priority": "P3",
   "status": "risk-pass-2026-06-16-review-needed",
   "enabled": true,
+  "noindex": true,
   "seoTitle": "Trauermusik Rheinland | Viola für Abschied",
   "seoDescription": "Trauermusik Rheinland: würdevolle Viola für Trauerfeier, Beerdigung und Abschied im Rheinland. Schnelle Rückmeldung.",
   "hero": {
@@ -47,7 +48,7 @@
       },
       {
         "question": "Welche Orte passen für Trauermusik im Rheinland?",
-        "answer": "Bei Abschieden rund um Düsseldorf, Köln und Bonn ist wichtig, ob Musik im Raum, am Grab oder als stiller Übergang gebraucht wird. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Ja. Ablauf, Ankunft, Einsätze und Stückauswahl kläre ich gern direkt mit Bestattungshaus, Pfarrer:in oder Trauerredner:in, damit die Familie entlastet ist."
+        "answer": "Bei Abschieden rund um Düsseldorf, Köln und Bonn ist wichtig, ob Musik im Raum, am Grab oder als stiller Übergang gebraucht wird. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Ablauf, Ankunft, Einsätze und Stückauswahl kläre ich gern direkt mit Bestattungshaus, Pfarrer:in oder Trauerredner:in, damit die Familie entlastet ist."
       },
       {
         "question": "Warum ist die genaue Location im Rheinland so wichtig?",
@@ -124,7 +125,7 @@
       {
         "rom": "Vorab",
         "title": "Ein Kontakt reicht",
-        "poet": "Datum, Uhrzeit, Trauerort, Ablauf und Wunschstücke genügen für den ersten Schritt. Die Anfrage ist kostenlos; der Preis wird nach Rahmen und Aufwand vereinbart. Wenn Trauerfeier und Grab an verschiedenen Orten liegen, prüfe ich Weg und Zeitfenster vorab. Erst dann lässt sich verlässlich sagen, ob Musik an beiden Stellen sinnvoll möglich ist. "
+        "poet": "Datum, Uhrzeit, Trauerort, Ablauf und Wunschstücke genügen für den ersten Schritt. Die Anfrage ist kostenlos; der Preis wird nach Rahmen und Aufwand vereinbart. Wenn Trauerfeier und Grab an verschiedenen Orten liegen, prüfe ich Weg und Zeitfenster vorab. Erst dann lässt sich verlässlich sagen, ob Musik an beiden Stellen sinnvoll möglich ist."
       },
       {
         "rom": "Vor Ort",

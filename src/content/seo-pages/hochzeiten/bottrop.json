@@ -8,6 +8,7 @@
   "priority": "P3",
   "status": "rewritten-batch-16-stretched-review-needed",
   "enabled": true,
+  "noindex": true,
   "seoTitle": "Hochzeitsmusik Bottrop | Viola für Trauung",
   "seoDescription": "Hochzeitsmusik Bottrop: Solo-Viola für Trauung, Empfang und Dinner in Bottrop. Anfrage kostenlos, Preis nach Rahmen.",
   "hero": {
@@ -26,7 +27,7 @@
         "paragraphs": [
           "Typische Rahmen sind Standesamt, Kirche, freie Trauung, Schloss-, Hotel-, Garten- oder Restaurantlocation. Vor Ort kann das eine Trauung im Standesamt oder in der Kirche, eine freie Trauung im Grünen oder ein Empfang im Umfeld von Stadtgarten, Kirchhellen und Ruhrgebiet sein. Je nach Ort ist entscheidend, ob Musik sammelt, einen einzelnen Moment trägt oder über mehrere kurze Sets Atmosphäre schafft.",
           "Ich kläre vorab nicht nur Stücke, sondern auch praktische Punkte: genaue Adresse, Park- oder Haltemöglichkeit, Etage, Raum, Aufbauplatz und eine Kontaktperson vor Ort. Bei Terminen rund um Stadtgarten, Kirchhellen und Ruhrgebiet plane ich lieber etwas Puffer für Halten, Parken, Stimmen und den Weg zum Raum ein.",
-          "Vorab klären wir deshalb Raum, Zugang, Startsignal, Wetteroption und mögliche Wechsel zwischen Trauung und Empfang. "
+          "Vorab klären wir deshalb Raum, Zugang, Startsignal, Wetteroption und mögliche Wechsel zwischen Trauung und Empfang."
         ],
         "image": {
           "src": "/uploads/mq0uvv7v-20250327-DSC01550.webp",
@@ -70,7 +71,7 @@
         "lede": "Eine Trauung in Bottrop rund um Stadtgarten und Kirchhellen kann mit einem ruhigen Einzug beginnen, beim Ringtausch sehr reduziert werden und nach dem Auszug in leichte Empfangsmusik wechseln.",
         "paragraphs": [
           "Wenn die Location zwischen Stadtgarten und Kirchhellen mehrere Wege zwischen Trauung, Fotos und Empfang hat, plane ich lieber kürzere, sichere Einsätze als einen zu langen Musikblock.",
-          "Wenn Trauung und Empfang an verschiedenen Orten liegen, prüfe ich Weg und Zeitfenster vorab. Erst dann lässt sich verlässlich sagen, ob Musik an beiden Stellen sinnvoll möglich ist. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand. "
+          "Wenn Trauung und Empfang an verschiedenen Orten liegen, prüfe ich Weg und Zeitfenster vorab. Erst dann lässt sich verlässlich sagen, ob Musik an beiden Stellen sinnvoll möglich ist. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand."
         ],
         "image": {
           "src": "/uploads/mq0uvv7v-20250327-DSC01550.webp",
@@ -110,7 +111,7 @@
         "text": "Die Anfrage ist kostenlos. Der Preis richtet sich nach Dauer, Ort, Vorbereitung, Wunschmusik, Anfahrt und Aufwand - nicht nach einem pauschalen Versprechen."
       }
     ],
-    "footnote": "Für Bottrop sind besonders genaue Adresse, Park- oder Haltemöglichkeit, Etage, Raum, Aufbauplatz und eine Kontaktperson vor Ort hilfreich. "
+    "footnote": "Für Bottrop sind besonders genaue Adresse, Park- oder Haltemöglichkeit, Etage, Raum, Aufbauplatz und eine Kontaktperson vor Ort hilfreich."
   },
   "faq": {
     "eyebrow": "Gut zu wissen",
@@ -139,7 +140,7 @@
       },
       {
         "question": "Was ist in Bottrop organisatorisch wichtig?",
-        "answer": "Wichtig sind genaue Adresse, Park- oder Haltemöglichkeit, Etage, Raum, Aufbauplatz und eine Kontaktperson vor Ort.Für einen Termin in Bottrop brauche ich die genaue Adresse, die Zeremonieform, den Spielort und ein klares Startsignal. Bei Terminen rund um Stadtgarten, Kirchhellen und Ruhrgebiet plane ich lieber etwas Puffer für Halten, Parken, Stimmen und den Weg zum Raum ein. Diese lokalen Details beeinflussen Timing, Aufbau und die Frage, wie viel Musik sinnvoll ist."
+        "answer": "Wichtig sind genaue Adresse, Park- oder Haltemöglichkeit, Etage, Raum, Aufbauplatz und eine Kontaktperson vor Ort. Für einen Termin in Bottrop brauche ich die genaue Adresse, die Zeremonieform, den Spielort und ein klares Startsignal. Bei Terminen rund um Stadtgarten, Kirchhellen und Ruhrgebiet plane ich lieber etwas Puffer für Halten, Parken, Stimmen und den Weg zum Raum ein. Diese lokalen Details beeinflussen Timing, Aufbau und die Frage, wie viel Musik sinnvoll ist."
       },
       {
         "question": "Welche Orte passen für Hochzeitsmusik in Bottrop?",

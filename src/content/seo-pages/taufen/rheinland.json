@@ -8,6 +8,7 @@
   "priority": "P3",
   "status": "rewritten-batch-16-stretched-review-needed",
   "enabled": true,
+  "noindex": true,
   "seoTitle": "Taufmusik Rheinland | Viola zur Taufe",
   "seoDescription": "Taufmusik Rheinland: sanfte Viola für Taufe, Segnung und Familienfeier im Rheinland. Anfrage kostenlos.",
   "hero": {
@@ -70,7 +71,7 @@
         "lede": "Eine Taufe im Rheinland zwischen Düsseldorf, Köln und Bonn kann mit einem sanften Einzug beginnen, die Taufhandlung ruhig rahmen und den Auszug oder Empfang warm öffnen.",
         "paragraphs": [
           "Wenn Kirche und Familienfeier zwischen Düsseldorf und Köln an verschiedenen Orten stattfinden, klären wir vorher, ob ein einzelner musikalischer Schwerpunkt reicht oder ob ein zweites kurzes Set sinnvoll ist.",
-          "Wenn Taufe und Familienfeier an verschiedenen Orten stattfinden, prüfe ich Weg und Zeitfenster vorab. Erst dann lässt sich sagen, ob ein zweiter musikalischer Einsatz sinnvoll ist. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand. "
+          "Wenn Taufe und Familienfeier an verschiedenen Orten stattfinden, prüfe ich Weg und Zeitfenster vorab. Erst dann lässt sich sagen, ob ein zweiter musikalischer Einsatz sinnvoll ist. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand."
         ],
         "image": {
           "src": "/uploads/_DSC7270.webp",
@@ -111,7 +112,7 @@
       },
       {
         "question": "Welche Orte passen für Taufmusik im Rheinland?",
-        "answer": "Das kann eine Kirche, Kapelle, ein Gemeindehaus, ein Garten oder eine Familienfeier im Umfeld von Düsseldorf, Köln und Bonn sein. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Ja. Wenn gewünscht, kläre ich Einsätze, Dauer und Startsignale direkt mit Pfarrer:in, Musiker:in oder freier Rednerin."
+        "answer": "Das kann eine Kirche, Kapelle, ein Gemeindehaus, ein Garten oder eine Familienfeier im Umfeld von Düsseldorf, Köln und Bonn sein. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Wenn gewünscht, kläre ich Einsätze, Dauer und Startsignale direkt mit Pfarrer:in, Musiker:in oder freier Rednerin."
       },
       {
         "question": "Warum ist die genaue Location im Rheinland so wichtig?",

@@ -8,6 +8,7 @@
   "priority": "P3",
   "status": "rewritten-batch-16-stretched-review-needed",
   "enabled": true,
+  "noindex": true,
   "seoTitle": "Viola Konzert Rhein-Ruhr | Viola für Events",
   "seoDescription": "Viola Konzert Rhein-Ruhr: kuratiertes Viola-Programm für Vernissage, Lesung und Kulturabend in der Region Rhein-Ruhr. Anfrage kostenlos.",
   "hero": {
@@ -70,7 +71,7 @@
         "lede": "Ein Kulturabend in der Region Rhein-Ruhr zwischen Rheinland, Ruhrgebiet und mit kurzen Wegen nach Düsseldorf kann aus einem kurzen kuratierten Block, einer persönlichen Anmoderation und einem offenen Ausklang bestehen.",
         "paragraphs": [
           "Wenn Raum und Publikum im Umfeld von Rheinland eher klein sind, funktioniert ein konzentriertes Programm oft stärker als ein zu langer Abend mit zu vielen Stilen.",
-          "Wenn Konzert, Moderation und Empfang verschiedene Räume nutzen, klären wir Wechsel, Aufbau und Zeitfenster vorab. So bleibt der Programmbogen ruhig. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand. "
+          "Wenn Konzert, Moderation und Empfang verschiedene Räume nutzen, klären wir Wechsel, Aufbau und Zeitfenster vorab. So bleibt der Programmbogen ruhig. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand."
         ],
         "image": {
           "src": "/uploads/mq0uvva2-20250327-DSC01714.webp",
@@ -111,7 +112,7 @@
       },
       {
         "question": "Welche Orte passen für Viola Konzert in der Region Rhein-Ruhr?",
-        "answer": "Das kann eine Galerie, ein Salon, eine Lesung, eine Vernissage, ein Kulturraum oder ein privater Konzertabend im Umfeld von Rheinland, Ruhrgebiet und mit kurzen Wegen nach Düsseldorf sein. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Ja. Kurze persönliche Anmoderationen können ein Programm zugänglicher machen, ohne den musikalischen Fokus zu verlieren."
+        "answer": "Das kann eine Galerie, ein Salon, eine Lesung, eine Vernissage, ein Kulturraum oder ein privater Konzertabend im Umfeld von Rheinland, Ruhrgebiet und mit kurzen Wegen nach Düsseldorf sein. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Kurze persönliche Anmoderationen können ein Programm zugänglicher machen, ohne den musikalischen Fokus zu verlieren."
       },
       {
         "question": "Warum ist die genaue Location in der Region Rhein-Ruhr so wichtig?",

@@ -8,6 +8,7 @@
   "priority": "P3",
   "status": "geige-expansion-2026-06-23-review-needed",
   "enabled": true,
+  "noindex": true,
   "seoTitle": "Geigenunterricht Wülfrath | Geige lernen",
   "seoDescription": "Geigenunterricht Wülfrath: Geigen- und Bratschenunterricht für Kinder und Erwachsene in Wülfrath. Probestunde, Ziele und Unterrichtsrhythmus transparent klären.",
   "hero": {
@@ -26,7 +27,7 @@
         "paragraphs": [
           "Typische Rahmen sind regelmäßiger Einzelunterricht, Wiedereinstieg, Anfänger:innen-Aufbau, Technikphase oder Vorbereitung auf ein Ziel. Für Schüler:innen rund um Niederberg, Mettmann und Velbert ist nicht nur die Stunde wichtig, sondern ob Üben, Fahrweg und Motivation zwischen den Terminen zusammenpassen. Entscheidend ist nicht nur der Ortsname, sondern ob Unterrichtsweg, Konzentration, Instrument und Übezeit im Alltag wirklich zusammenpassen.",
           "Ich kläre vorab praktische Punkte: möglicher Unterrichtsort oder Treffpunkt, Instrument, Alter, Lernstand, Wochenrhythmus und Zeit zum Üben. Bei Wegen rund um Niederberg, Mettmann und Velbert ist wichtig, ob die Unterrichtszeit auch mit Schule, Arbeit, Familie und Übezeit zusammenpasst.",
-          "Gerade in Wülfrath hilft ein klarer Aufbau: wenig Druck, genaue Klangarbeit und Aufgaben, die zwischen zwei Stunden wirklich wiederholt werden können. "
+          "Gerade in Wülfrath hilft ein klarer Aufbau: wenig Druck, genaue Klangarbeit und Aufgaben, die zwischen zwei Stunden wirklich wiederholt werden können."
         ],
         "image": {
           "src": "/uploads/mq0uvva2-20250327-DSC01714.webp",
@@ -70,7 +71,7 @@
         "lede": "Geigenunterricht in Wülfrath rund um Niederberg und Mettmann kann mit einer Probestunde beginnen, danach einen Wochenrhythmus bekommen und mit klaren Übeaufgaben wachsen.",
         "paragraphs": [
           "Wenn Alltag, Fahrweg und Übezeit rund um Niederberg knapp sind, ist ein realistischer Plan wichtiger als ein großes Versprechen: lieber wenige klare Aufgaben, die wirklich wiederholt werden.",
-          "Wenn Unterrichtsweg und Alltag rund um Niederberg anders aussehen als Richtung Mettmann, plane ich lieber zuerst eine einzelne Probestunde statt sofort einen festen Rhythmus. Für die Buchung klären wir nach der kostenlosen Probestunde, ob Ziel, Weg, Rhythmus und Preisrahmen wirklich passen. "
+          "Wenn Unterrichtsweg und Alltag rund um Niederberg anders aussehen als Richtung Mettmann, plane ich lieber zuerst eine einzelne Probestunde statt sofort einen festen Rhythmus. Für die Buchung klären wir nach der kostenlosen Probestunde, ob Ziel, Weg, Rhythmus und Preisrahmen wirklich passen."
         ],
         "image": {
           "src": "/uploads/_DSC7270.webp",
@@ -111,7 +112,7 @@
       },
       {
         "question": "Welche Unterrichtssituation passt in Wülfrath?",
-        "answer": "Sinnvoll ist ein Rahmen, der regelmäßig machbar bleibt: Lernstand, Instrument, Weg, Übezeit und Alltag rund um Niederberg, Mettmann und Velbert müssen zusammenpassen. Die kostenlose Probestunde klärt genau das. Ja. Haltung, Bogenführung, Rhythmus, Ton und Notenlesen werden ruhig aufgebaut, damit der erste Fortschritt nicht nur zufällig entsteht."
+        "answer": "Sinnvoll ist ein Rahmen, der regelmäßig machbar bleibt: Lernstand, Instrument, Weg, Übezeit und Alltag rund um Niederberg, Mettmann und Velbert müssen zusammenpassen. Die kostenlose Probestunde klärt genau das. Haltung, Bogenführung, Rhythmus, Ton und Notenlesen werden ruhig aufgebaut, damit der erste Fortschritt nicht nur zufällig entsteht."
       },
       {
         "question": "Warum fragst du nach dem genauen Ort in Wülfrath?",
@@ -190,7 +191,7 @@
         "text": "Der Preis richtet sich nach Dauer, Rhythmus und Rahmen des Unterrichts. Das klären wir offen, bevor regelmäßiger Unterricht beginnt."
       }
     ],
-    "footnote": "Für Wülfrath sind Lernstand, möglicher Unterrichtsort oder Treffpunkt, Instrument und Wochenrhythmus besonders hilfreich. "
+    "footnote": "Für Wülfrath sind Lernstand, möglicher Unterrichtsort oder Treffpunkt, Instrument und Wochenrhythmus besonders hilfreich."
   },
   "elegy": {
     "passages": []

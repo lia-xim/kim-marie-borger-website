@@ -8,13 +8,13 @@
   "priority": "P1",
   "status": "winter-2026-11-10-review-needed",
   "enabled": true,
-  "seoTitle": "Live-Musik für die Weihnachtsfeier | Viola für Firmen",
-  "seoDescription": "Musik für eure Firmen-Weihnachtsfeier: Solo-Viola zum Empfang, als Dinnermusik oder als festlicher Programmpunkt. Weihnachtliche Stücke, Reden und Zeitplan abstimmen.",
+  "seoTitle": "Live-Musik für Weihnachtsfeier & Neujahrsempfang | Viola",
+  "seoDescription": "Solo-Viola für Firmen-Weihnachtsfeier und Neujahrsempfang: warm zum Empfang, dezent zum Dinner oder als kurzer Programmpunkt. Termin und Ablauf abstimmen.",
   "hero": {
-    "eyebrow": "Weihnachtsfeier",
-    "title": "Live-Musik für eure Weihnachtsfeier – festlich, ohne die Gespräche zu übertönen.",
-    "lead": "Bei der Weihnachtsfeier soll das Team ankommen, anstoßen und ins Gespräch finden. Ich spiele Solo-Viola zum Empfang, dezent zum Dinner oder als kurzen weihnachtlichen Programmpunkt – abgestimmt auf Ablauf, Raum und Reden.",
-    "badge": "Dezember-Termine früh anfragen"
+    "eyebrow": "Weihnachtsfeier & Neujahrsempfang",
+    "title": "Live-Musik für Weihnachtsfeier und Neujahrsempfang – festlich, ohne Gespräche zu übertönen.",
+    "lead": "Bei der Weihnachtsfeier oder beim Neujahrsempfang soll das Team ankommen, anstoßen und ins Gespräch finden. Ich spiele Solo-Viola zum Empfang, dezent zum Dinner oder als kurzen festlichen Programmpunkt – abgestimmt auf Ablauf, Raum und Reden.",
+    "badge": "Termine für Dezember & Januar anfragen"
   },
   "split": {
     "seal": "Weihnachtsfeier\nTeam & Gäste\nLive-Viola",
@@ -66,7 +66,7 @@
         "title": "Was ich für das Angebot brauche.",
         "paragraphs": [
           "Nennt Datum, Uhrzeit, Location, ungefähre Gästezahl und den geplanten Ablauf mit Reden, Essen und Programmpunkten. Gut zu wissen ist auch, ob die Feier im Büro, im Restaurant oder in einer Eventlocation stattfindet – davon hängen Platz, Lautstärke und Aufbau ab.",
-          "Freitage und Samstage im Dezember sind für Weihnachtsfeiern besonders gefragt. Wer früh anfragt, hat die größere Terminauswahl. Ihr bekommt ein individuelles Angebot mit Spielzeit, Anfahrt und Vorbereitung und eine reguläre Rechnung für die Buchhaltung."
+          "Freitage und Samstage im Dezember sowie frühe Termine im Januar für Neujahrsempfänge sind besonders gefragt. Wer früh anfragt, hat die größere Terminauswahl. Ihr bekommt ein individuelles Angebot mit Spielzeit, Anfahrt und Vorbereitung und eine reguläre Rechnung für die Buchhaltung."
         ],
         "image": {
           "src": "/uploads/_DSC7270.webp",
@@ -109,6 +109,10 @@
         "answer": "Auf Anfrage prüfe ich passende Kolleg:innen und deren Verfügbarkeit. Im Dezember sollte eine größere Besetzung besonders früh angefragt werden."
       },
       {
+        "question": "Passt Live-Viola auch für einen Neujahrsempfang oder Jahresauftakt?",
+        "answer": "Ja. Gerade beim Neujahrsempfang im Januar oder Februar schafft Solo-Viola beim Ankommen, zwischen Reden und beim Austausch mit Kund:innen oder Team einen ruhigen, festlichen Rahmen – ohne weihnachtliches Programm, sondern mit Klassik, Film- und moderner Instrumentalmusik."
+      },
+      {
         "question": "Bekommen wir eine Rechnung für die Firma?",
         "answer": "Ja, eine reguläre Rechnung mit allen Angaben für eure Buchhaltung."
       }
@@ -131,10 +135,10 @@
   "editorNotes": "Winter-SEO 10.11.2026: Neue Saisonseite für Firmen-Weihnachtsfeiern. Anlass: GSC zeigt 'weihnachtsfeier dinnermusik' (Pos. 88) ohne passende Zielseite; Weihnachtsfeier war bisher nur ein Stichwort auf /firmenfeiern/. Keine Preise, keine erfundenen Referenzen. Konkrete Weihnachtsstücke bitte durch Kim bestätigen lassen.",
   "contact": {
     "eyebrow": "Anfrage",
-    "title": "Musik für eure Weihnachtsfeier anfragen",
+    "title": "Musik für Weihnachtsfeier oder Neujahrsempfang anfragen",
     "lead": "Schickt mir Datum, Location, Gästezahl und den geplanten Ablauf. Ich melde mich mit einer Einschätzung zu Spielzeit, Stückauswahl und Angebot.",
     "checklist": [
-      "Weihnachtsfeier mit Team, Kund:innen oder Partnern",
+      "Weihnachtsfeier oder Neujahrsempfang mit Team, Kund:innen oder Partnern",
       "Empfang, Dinner oder festlicher Programmpunkt",
       "Termin, Ablauf & Rechnung"
     ],

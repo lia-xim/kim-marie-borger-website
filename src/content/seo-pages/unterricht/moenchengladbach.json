@@ -8,6 +8,7 @@
   "priority": "P2",
   "status": "manual-local-hold-for-evidence-2026-07-29",
   "enabled": true,
+  "noindex": true,
   "seoTitle": "Geigenunterricht Mönchengladbach | Geige lernen",
   "seoDescription": "Geigenunterricht Mönchengladbach: Geigen- und Bratschenunterricht für Kinder und Erwachsene in Mönchengladbach. Probestunde, Ziele und Unterrichtsrhythmus transparent klären.",
   "hero": {

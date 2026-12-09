@@ -8,6 +8,7 @@
   "priority": "P2",
   "status": "manual-local-hold-for-evidence-2026-07-29",
   "enabled": true,
+  "noindex": true,
   "seoTitle": "Hochzeitsmusik Neuss | Viola für Trauung",
   "seoDescription": "Hochzeitsmusik Neuss: Solo-Viola für Trauung, Empfang und Dinner in Neuss. Ablauf, Wunschmusik und Preis transparent klären.",
   "hero": {

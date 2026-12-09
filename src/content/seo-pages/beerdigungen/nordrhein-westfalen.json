@@ -8,6 +8,7 @@
   "priority": "P3",
   "status": "risk-pass-2026-06-16-review-needed",
   "enabled": true,
+  "noindex": true,
   "seoTitle": "Trauermusik Nordrhein-Westfalen | Viola für Abschied",
   "seoDescription": "Trauermusik Nordrhein-Westfalen: würdevolle Viola für Trauerfeier, Beerdigung und Abschied in Nordrhein-Westfalen. Schnelle Rückmeldung.",
   "hero": {
@@ -47,7 +48,7 @@
       },
       {
         "question": "Welche Orte passen für Trauermusik in Nordrhein-Westfalen?",
-        "answer": "Trauermusik braucht hier weniger Show als Verlässlichkeit: Ort, Einsatz und Länge müssen im Umfeld von Rheinland, Ruhrgebiet bis Bergisches Land und Münsterland ruhig abgestimmt sein. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Ja. Ablauf, Ankunft, Einsätze und Stückauswahl kläre ich gern direkt mit Bestattungshaus, Pfarrer:in oder Trauerredner:in, damit die Familie entlastet ist."
+        "answer": "Trauermusik braucht hier weniger Show als Verlässlichkeit: Ort, Einsatz und Länge müssen im Umfeld von Rheinland, Ruhrgebiet bis Bergisches Land und Münsterland ruhig abgestimmt sein. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Ablauf, Ankunft, Einsätze und Stückauswahl kläre ich gern direkt mit Bestattungshaus, Pfarrer:in oder Trauerredner:in, damit die Familie entlastet ist."
       },
       {
         "question": "Warum ist die genaue Location in Nordrhein-Westfalen so wichtig?",

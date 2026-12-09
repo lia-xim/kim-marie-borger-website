@@ -82,7 +82,7 @@
         "ctas": [
           {
             "label": "Trauermusik buchen",
-            "link": "/beerdigungen/trauermusik-buchen/",
+            "link": "/beerdigungen/",
             "style": "link-line"
           },
           {
@@ -128,7 +128,7 @@
         "rom": "Musik",
         "title": "Ein passendes Stück auswählen",
         "poet": "Ein persönliches Lied oder ruhiges Repertoire wird auf Solo-Fassung und Länge geprüft. Es muss kein langer Vortrag entstehen.",
-        "href": "/beerdigungen/trauermusik-repertoire/",
+        "href": "/ratgeber/trauermusik-repertoire/",
         "linkLabel": "Repertoire als Orientierung"
       }
     ],

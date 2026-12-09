@@ -8,8 +8,8 @@
   "priority": "P1",
   "status": "manual-human-editorial-final-2026-07-29",
   "enabled": true,
-  "seoTitle": "Geigenunterricht Köln | Kostenlose Probestunde",
-  "seoDescription": "Geigenunterricht in Köln für Kinder, Erwachsene und Wiedereinsteiger. Haltung, Bogen, Klang und Üben verständlich aufbauen. Kostenlose Probestunde anfragen.",
+  "seoTitle": "Geigenunterricht Köln | Kinder, Erwachsene & Probestunde",
+  "seoDescription": "Persönlicher Geigenunterricht in Köln für Kinder, Erwachsene und Wiedereinsteiger – auch Bratsche. Kostenlose und unverbindliche Probestunde anfragen.",
   "hero": {
     "eyebrow": "Geige & Bratsche lernen",
     "title": "Geigenunterricht in Köln, der zu deinem Einstieg passt.",
@@ -35,8 +35,8 @@
         "imageFirst": false,
         "ctas": [
           {
-            "label": "So gelingt der Einstieg ins Geigespielen",
-            "link": "/unterricht/geige-lernen/",
+            "label": "Alle Infos zum Geigen- & Bratschenunterricht",
+            "link": "/unterricht/",
             "style": "link-line"
           },
           {
@@ -193,7 +193,7 @@
   "contact": {
     "eyebrow": "Probestunde anfragen",
     "title": "Geigenunterricht in Köln anfragen",
-    "lead": "Schreib mir kurz Alter, Lernstand, vorhandenes Instrument, Ziel, möglicher Unterrichtsrhythmus, Weg, Übezeit und Frage zur Probestunde. Danach klären wir, ob eine kostenlose Probestunde in Köln, ein regelmäßiger Rhythmus oder zuerst eine Orientierung sinnvoll ist.",
+    "lead": "Schreib mir kurz Alter, Lernstand, vorhandenes Instrument, Ziel, möglichen Unterrichtsrhythmus, Weg, Übezeit und Frage zur Probestunde. Danach klären wir, ob eine kostenlose Probestunde in Köln, ein regelmäßiger Rhythmus oder zuerst eine Orientierung sinnvoll ist.",
     "checklist": [
       "Köln",
       "Lernstand",

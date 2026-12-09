@@ -8,6 +8,7 @@
   "priority": "P3",
   "status": "rewritten-batch-16-stretched-review-needed",
   "enabled": true,
+  "noindex": true,
   "seoTitle": "Taufmusik Nordrhein-Westfalen | Viola zur Taufe",
   "seoDescription": "Taufmusik Nordrhein-Westfalen: sanfte Viola für Taufe, Segnung und Familienfeier in Nordrhein-Westfalen. Anfrage kostenlos.",
   "hero": {
@@ -70,7 +71,7 @@
         "lede": "Eine Taufe in Nordrhein-Westfalen mit konkretem Ort in NRW kann mit einem sanften Einzug beginnen, die Taufhandlung ruhig rahmen und den Auszug oder Empfang warm öffnen.",
         "paragraphs": [
           "Wenn Kirche und Familienfeier zwischen Rheinland und Ruhrgebiet bis Bergisches Land an verschiedenen Orten stattfinden, klären wir vorher, ob ein einzelner musikalischer Schwerpunkt reicht oder ob ein zweites kurzes Set sinnvoll ist.",
-          "Wenn nur Nordrhein-Westfalen genannt wird, ist der nächste Schritt immer die konkrete Stadt. Erst danach lassen sich Anfahrt, Dauer und musikalischer Umfang fair planen. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand. "
+          "Wenn nur Nordrhein-Westfalen genannt wird, ist der nächste Schritt immer die konkrete Stadt. Erst danach lassen sich Anfahrt, Dauer und musikalischer Umfang fair planen. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand."
         ],
         "image": {
           "src": "/uploads/_DSC7270.webp",
@@ -111,7 +112,7 @@
       },
       {
         "question": "Welche Orte passen für Taufmusik in Nordrhein-Westfalen?",
-        "answer": "Das kann eine Kirche, Kapelle, ein Gemeindehaus, ein Garten oder eine Familienfeier im Umfeld von Rheinland, Ruhrgebiet bis Bergisches Land und Münsterland sein. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Ja. Wenn gewünscht, kläre ich Einsätze, Dauer und Startsignale direkt mit Pfarrer:in, Musiker:in oder freier Rednerin."
+        "answer": "Das kann eine Kirche, Kapelle, ein Gemeindehaus, ein Garten oder eine Familienfeier im Umfeld von Rheinland, Ruhrgebiet bis Bergisches Land und Münsterland sein. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Wenn gewünscht, kläre ich Einsätze, Dauer und Startsignale direkt mit Pfarrer:in, Musiker:in oder freier Rednerin."
       },
       {
         "question": "Warum ist die genaue Location in Nordrhein-Westfalen so wichtig?",

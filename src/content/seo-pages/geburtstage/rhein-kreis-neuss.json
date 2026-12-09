@@ -8,6 +8,7 @@
   "priority": "P3",
   "status": "rewritten-batch-16-stretched-review-needed",
   "enabled": true,
+  "noindex": true,
   "seoTitle": "Live Musik Geburtstag Rhein-Kreis Neuss | Viola für Feiern",
   "seoDescription": "Live Musik Geburtstag Rhein-Kreis Neuss: Solo-Viola für Geburtstag, Dinner, Empfang und Überraschung im Rhein-Kreis Neuss. Anfrage kostenlos.",
   "hero": {
@@ -69,7 +70,7 @@
         "lede": "Eine private Feier im Rhein-Kreis Neuss zwischen Neuss, Dormagen und Meerbusch kann mit einem Überraschungsstück beginnen und danach in kurze Sets wechseln, die Gespräche nicht überdecken.",
         "paragraphs": [
           "Wenn das erste Stück im Umfeld von Neuss eine Überraschung ist, braucht es ein klares Signal von einer Kontaktperson, damit der Einsatz nicht zu früh oder zu spät kommt.",
-          "Wenn Anfrage und Feier nur mit Rhein-Kreis Neuss beschrieben sind, frage ich nach Stadt und Adresse, bevor ich Umfang oder Preis nenne; ein Termin in Neuss ist praktisch anders als einer Richtung Dormagen. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand. "
+          "Wenn Anfrage und Feier nur mit Rhein-Kreis Neuss beschrieben sind, frage ich nach Stadt und Adresse, bevor ich Umfang oder Preis nenne; ein Termin in Neuss ist praktisch anders als einer Richtung Dormagen. Vor der Buchung klären wir Repertoire, Wunschmusik und möglichen Zusatzaufwand."
         ],
         "image": {
           "src": "/uploads/mq0uvvd3-20250327-DSC01769.webp",
@@ -111,7 +112,7 @@
       },
       {
         "question": "Welche Orte passen für Live Musik Geburtstag im Rhein-Kreis Neuss?",
-        "answer": "Private Feiern rund um Neuss, Dormagen und Meerbusch funktionieren musikalisch am besten, wenn Überraschung, Empfang und Dinner nicht miteinander konkurrieren. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Ja. Ankunft, Einsatz und erstes Stück stimme ich diskret mit einer Kontaktperson ab, damit der Moment persönlich und ruhig bleibt."
+        "answer": "Private Feiern rund um Neuss, Dormagen und Meerbusch funktionieren musikalisch am besten, wenn Überraschung, Empfang und Dinner nicht miteinander konkurrieren. Wichtig ist weniger ein spektakulärer Ortsname als ein Raum, in dem Lautstärke, Startsignal und Ablauf funktionieren. Ankunft, Einsatz und erstes Stück stimme ich diskret mit einer Kontaktperson ab, damit der Moment persönlich und ruhig bleibt."
       },
       {
         "question": "Warum ist die genaue Location im Rhein-Kreis Neuss so wichtig?",

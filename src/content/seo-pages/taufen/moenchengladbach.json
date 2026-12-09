@@ -8,6 +8,7 @@
   "priority": "P2",
   "status": "manual-local-hold-for-evidence-2026-07-29",
   "enabled": true,
+  "noindex": true,
   "seoTitle": "Taufmusik Mönchengladbach | Viola zur Taufe",
   "seoDescription": "Taufmusik Mönchengladbach: Solo-Viola für Taufe, Segnung und Familienfeier in Mönchengladbach. Ablauf, Wunschmusik und Preis transparent klären.",
   "hero": {
