@@ -91,7 +91,7 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 		internalLinks: [
 			{ label: 'Hochzeitsmusik im Freien: Wetter und Standort planen', href: '/ratgeber/hochzeitsmusik-im-freien/' },
 			{ label: 'Hochzeitsmusik buchen', href: '/hochzeiten/', note: 'Leistungsseite mit Anfrage' },
-			{ label: 'Musik zur Trauung', href: '/hochzeiten/musik-zur-trauung/', note: 'passende Themenseite' },
+			{ label: 'Musik im Standesamt planen', href: '/ratgeber/musik-im-standesamt/', note: 'Ablauf & Checkliste' },
 			{ label: 'Musik zur freien Trauung', href: '/hochzeiten/musik-freie-trauung/' },
 			{ label: 'Musik zum Ringtausch', href: '/hochzeiten/musik-ringtausch/' },
 		],
@@ -151,7 +151,7 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 					'Ordnet jedem bestätigten Einsatz ein Stück und ein Startsignal zu. Ist das Zeitfenster knapp, entscheidet euch für die Momente, die euch am wichtigsten sind. Länge und Schluss der Fassung werden so geplant, dass sie zum tatsächlichen Ablauf passen.',
 				],
 				links: [
-					{ label: 'Musik während der Unterschrift', href: '/hochzeiten/musik-unterschrift-standesamt/' },
+					{ label: 'Musik zum Einzug', href: '/hochzeiten/musik-brauteinzug/' },
 					{ label: 'Musik zum Auszug', href: '/hochzeiten/musik-auszug/' },
 				],
 			},
@@ -173,10 +173,10 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 			},
 		],
 		internalLinks: [
-			{ label: 'Musik Standesamt Hochzeit', href: '/hochzeiten/musik-standesamt/', note: 'passende Themenseite' },
-			{ label: 'Hochzeitsmusik', href: '/hochzeiten/' },
-			{ label: 'Musik zur Unterschrift', href: '/hochzeiten/musik-unterschrift-standesamt/' },
+			{ label: 'Hochzeitsmusik mit Solo-Viola', href: '/hochzeiten/', note: 'Leistungsseite & Anfrage' },
+			{ label: 'Kosten für Hochzeitsmusik klären', href: '/ratgeber/hochzeitsmusik-kosten/' },
 			{ label: 'Musik zum Auszug', href: '/hochzeiten/musik-auszug/' },
+			{ label: 'Musik zum Sektempfang', href: '/hochzeiten/sektempfang/' },
 			{ label: 'Hochzeitsmusik in Düsseldorf', href: '/hochzeiten/duesseldorf/', note: 'Trauung und Empfang vor Ort abstimmen' },
 		],
 		nextStep: { label: 'Termin im Standesamt anfragen', href: '/anfragen/' },
@@ -258,8 +258,8 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 		internalLinks: [
 			{ label: 'Hochzeitsmusik buchen', href: '/hochzeiten/' },
 			{ label: 'Musik Brauteinzug', href: '/hochzeiten/musik-brauteinzug/' },
-			{ label: 'Musik nach dem Ja-Wort', href: '/hochzeiten/musik-nach-ja-wort/' },
-			{ label: 'Solo-Musikerin Hochzeit', href: '/hochzeiten/solo-musikerin-hochzeit/' },
+			{ label: 'Musik zum Ringtausch', href: '/hochzeiten/musik-ringtausch/' },
+			{ label: 'Viola-Hörproben im Portfolio', href: '/portfolio/' },
 		],
 		nextStep: { label: 'Wunschlied prüfen lassen', href: '/anfragen/' },
 		faqs: [
@@ -352,7 +352,7 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 					'Stirbt ein Mensch im Winter, findet die Trauerfeier manchmal mitten in der Adventszeit oder zwischen den Jahren statt. Manche Familien wünschen sich dann bewusst ein vertrautes Weihnachtslied, zum Beispiel „Es ist ein Ros entsprungen“ oder „Stille Nacht“ als leise Instrumentalfassung – vor allem, wenn die verstorbene Person Weihnachten geliebt hat.',
 					'Das ist kein Muss. Wichtig ist nur, was zur Familie passt. Für Termine rund um die Feiertage lohnt sich eine schnelle Anfrage, weil Trauerhallen, Kirchen und Bestattungshäuser in dieser Zeit oft dicht geplant sind.',
 				],
-				links: [{ label: 'Trauermusik kurzfristig anfragen', href: '/beerdigungen/trauermusik-buchen/' }],
+				links: [{ label: 'Trauermusik live mit Viola anfragen', href: '/beerdigungen/' }],
 			},
 			{
 				title: 'Live gespielt oder vom Band?',
@@ -360,12 +360,12 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 					'Musik von CD oder Playlist braucht eine funktionierende Anlage in Trauerhalle oder Kirche und jemanden, der im richtigen Moment startet und ausblendet. Live-Musik kann dagegen warten, leiser werden oder an der passenden Stelle enden, wenn sich der Ablauf verschiebt.',
 					'Für viele Familien ist es außerdem ein Unterschied, ob ein Lied abgespielt oder für den Menschen gespielt wird. Beides ist richtig – entscheidend ist, was euch im Moment des Abschieds hilft.',
 				],
-				links: [{ label: 'Instrumentale Trauermusik live', href: '/beerdigungen/instrumentalmusik-trauerfeier/' }],
+				links: [{ label: 'Hörproben der Solo-Viola', href: '/portfolio/' }],
 			},
 		],
 		internalLinks: [
-			{ label: 'Trauermusik live mit Viola', href: '/beerdigungen/', note: 'Leistung & Ablauf' },
-			{ label: 'Trauermusik-Repertoire', href: '/beerdigungen/trauermusik-repertoire/', note: 'Stücke für Solo-Viola' },
+			{ label: 'Trauermusik live mit Viola', href: '/beerdigungen/', note: 'Leistung & kurzfristige Anfrage' },
+			{ label: 'Abstimmung für Bestattungshäuser', href: '/fuer-bestattungshaeuser/', note: 'Direkter Kontakt für den Ablauf' },
 			{ label: 'Kosten für Trauermusik', href: '/ratgeber/trauermusik-kosten/' },
 			{ label: 'Hörproben der Viola', href: '/portfolio/' },
 		],
@@ -450,9 +450,9 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 		],
 		internalLinks: [
 			{ label: 'Beerdigung & Trauerfeier', href: '/beerdigungen/' },
-			{ label: 'Live-Musik Trauerfeier', href: '/beerdigungen/live-musik-trauerfeier/' },
+			{ label: 'Abstimmung für Bestattungshäuser', href: '/fuer-bestattungshaeuser/' },
 			{ label: 'Musik am Grab', href: '/beerdigungen/musik-am-grab/' },
-			{ label: 'Musikerin Trauerfeier', href: '/beerdigungen/musikerin-trauerfeier/' },
+			{ label: 'Lieder für die Beerdigung auswählen', href: '/ratgeber/trauermusik-repertoire/' },
 		],
 		nextStep: { label: 'Begleitung für Abschied klären', href: '/anfragen/' },
 		faqs: [
@@ -522,8 +522,8 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 			{ label: 'Bratsche und Geige: Klang und Größe vergleichen', href: '/ratgeber/bratsche-geige-unterschied/' },
 			{ label: 'Geigen- und Bratschenunterricht', href: '/unterricht/' },
 			{ label: 'Geigenunterricht Erwachsene', href: '/unterricht/geigenunterricht-erwachsene/' },
-			{ label: 'Geige lernen', href: '/unterricht/geige-lernen/' },
-			{ label: 'Bratschenunterricht Erwachsene', href: '/unterricht/bratschenunterricht-erwachsene/' },
+			{ label: 'Kostenlose Probestunde vorbereiten', href: '/ratgeber/geigen-probestunde/' },
+			{ label: 'Bratschenunterricht kennenlernen', href: '/unterricht/bratsche-unterricht/' },
 			{ label: 'Geigen- und Bratschenunterricht in Düsseldorf', href: '/unterricht/duesseldorf/', note: 'Probestunde für Geige oder Viola anfragen' },
 			{ label: 'Geigenunterricht in Köln', href: '/unterricht/koeln/', note: 'Einstieg oder Wiedereinstieg persönlich abstimmen' },
 		],
@@ -715,6 +715,12 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 			"body": [
 				"Eine eingeweihte Kontaktperson sollte vor Ort erreichbar sein. Sie kennt den Eingang, ermöglicht den Zugang und gibt das vereinbarte Startsignal. Klärt auch, wo ich vor dem Auftritt warten und mich vorbereiten kann, ohne die Überraschung unbeabsichtigt vorwegzunehmen.",
 				"Teilt mir bei der Anfrage mit, über welchen Kontakt die Absprachen laufen sollen. Wenn die Feier in einem Restaurant oder Veranstaltungsraum stattfindet, muss die verantwortliche Person dort den Auftritt ebenfalls kennen und dem geplanten Platz und Zeitfenster zustimmen."
+			],
+			"links": [
+				{
+					"label": "Musikalische Überraschung zum Geburtstag",
+					"href": "/geburtstage/musikalische-ueberraschung-geburtstag/"
+				}
 			]
 		},
 		{
@@ -734,7 +740,12 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 	"internalLinks": [
 		{
 			"label": "Live-Musik zum Geburtstag",
-			"href": "/geburtstage/"
+			"href": "/geburtstage/",
+			"note": "Solo-Viola für runde Geburtstage & private Feiern"
+		},
+		{
+			"label": "Musikalische Überraschung planen",
+			"href": "/geburtstage/musikalische-ueberraschung-geburtstag/"
 		},
 		{
 			"label": "Musik für private Feiern",
@@ -743,10 +754,6 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 		{
 			"label": "Hörproben im Portfolio",
 			"href": "/portfolio/"
-		},
-		{
-			"label": "Über Kim Marie Borger",
-			"href": "/ueber-mich/"
 		}
 	],
 	"nextStep": {
@@ -805,7 +812,7 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 			"links": [
 				{
 					"label": "Live-Musik für Firmenfeiern",
-					"href": "/firmenfeiern/musik-firmenfeier/"
+					"href": "/firmenfeiern/"
 				},
 				{
 					"label": "Solo-Viola hören",
@@ -867,11 +874,16 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 	"internalLinks": [
 		{
 			"label": "Firmenfeiern und Empfänge",
-			"href": "/firmenfeiern/"
+			"href": "/firmenfeiern/",
+			"note": "Leistungsseite & Anfrage"
 		},
 		{
-			"label": "Musik für die Firmenfeier",
-			"href": "/firmenfeiern/musik-firmenfeier/"
+			"label": "Live-Musik für die Weihnachtsfeier",
+			"href": "/firmenfeiern/musik-weihnachtsfeier/"
+		},
+		{
+			"label": "Briefing für Eventplaner",
+			"href": "/fuer-eventplaner/"
 		},
 		{
 			"label": "Firmenevents in Düsseldorf",
@@ -924,11 +936,29 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 	"lead": "Die Bratsche heißt auch Viola, die Geige auch Violine. Der Unterschied in einem Satz: Die Viola ist etwas größer, eine Quinte tiefer gestimmt (C–G–D–A statt G–D–A–E), wird im Altschlüssel notiert und klingt dunkler und wärmer. Gehalten und gespielt werden beide ähnlich — die musikalische Aufgabe ist aber eine andere.",
 	"summary": "Was Bratsche, Viola und Geige unterscheidet und worauf es bei der Instrumentenwahl für den Unterricht ankommt.",
 	"keyPoints": [
-		"Bratsche und Viola bezeichnen dasselbe Instrument.",
-		"Die Bratsche ist tiefer gestimmt als die Geige.",
-		"Für die Instrumentenwahl zählen Klanginteresse und eine passende Größe."
+		"Namen: Bratsche = Viola, Geige = Violine.",
+		"Stimmung: Bratsche C–G–D–A (eine Quinte tiefer), Geige G–D–A–E.",
+		"Klang & Größe: Die Bratsche ist etwas größer und klingt dunkler, wärmer und näher an der menschlichen Stimme.",
+		"Notenschlüssel: Geige im Violinschlüssel, Bratsche überwiegend im Altschlüssel."
 	],
 	"sections": [
+		{
+			"title": "Der Unterschied auf einen Blick",
+			"body": [
+				"Auf den ersten Blick sehen Geige (Violine) und Bratsche (Viola) sich sehr ähnlich — beide werden auf der Schulter gehalten und mit dem Bogen gestrichen. Die wichtigsten Unterschiede liegen in vier Punkten: Stimmung (Viola C–G–D–A statt Violine G–D–A–E), Klangfarbe (die Viola klingt dunkler, wärmer und voller), Korpusgröße (die Bratsche ist meist einige Zentimeter länger und tiefer gebaut) und Notation (Bratschennoten stehen im Altschlüssel, Geigennoten im Violinschlüssel).",
+				"Wenn du den Unterschied direkt hören möchtest, findest du in meinen Hörbeispielen Aufnahmen mit Solo-Viola. Und wenn du überlegst, selbst Geige oder Bratsche zu lernen, klären wir Klangwunsch und passende Größe am einfachsten in einer kostenlosen Probestunde."
+			],
+			"links": [
+				{
+					"label": "Klang der Viola in den Hörproben erleben",
+					"href": "/portfolio/"
+				},
+				{
+					"label": "Geigen- und Bratschenunterricht kennenlernen",
+					"href": "/unterricht/"
+				}
+			]
+		},
 		{
 			"title": "Stimmung und Klang: die tiefe C-Saite statt der hohen E-Saite",
 			"body": [
@@ -979,7 +1009,7 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 				},
 				{
 					"label": "Bratschenunterricht kennenlernen",
-					"href": "/unterricht/bratschenunterricht/"
+					"href": "/unterricht/bratsche-unterricht/"
 				}
 			]
 		},
@@ -1003,15 +1033,21 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 	"internalLinks": [
 		{
 			"label": "Geigen- und Bratschenunterricht",
-			"href": "/unterricht/"
+			"href": "/unterricht/",
+			"note": "Kostenlose Probestunde in Köln, Düsseldorf & NRW"
+		},
+		{
+			"label": "Viola-Hörproben im Portfolio",
+			"href": "/portfolio/",
+			"note": "Den warmen Klang der Bratsche direkt anhören"
 		},
 		{
 			"label": "Bratschenunterricht",
-			"href": "/unterricht/bratschenunterricht/"
+			"href": "/unterricht/bratsche-unterricht/"
 		},
 		{
-			"label": "Geigenunterricht",
-			"href": "/unterricht/geigenunterricht/"
+			"label": "Geigenunterricht für Erwachsene",
+			"href": "/unterricht/geigenunterricht-erwachsene/"
 		}
 	],
 	"nextStep": {
@@ -1202,8 +1238,8 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 			],
 			"links": [
 				{
-					"label": "Solo-Viola im Taufgottesdienst",
-					"href": "/taufen/musik-gottesdienst-taufe/"
+					"label": "Solo-Viola zur Taufe",
+					"href": "/taufen/musik-taufe/"
 				}
 			]
 		},
@@ -1244,8 +1280,8 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
 			"href": "/taufen/"
 		},
 		{
-			"label": "Musik im Taufgottesdienst",
-			"href": "/taufen/musik-gottesdienst-taufe/"
+			"label": "Musik zur Taufe",
+			"href": "/taufen/musik-taufe/"
 		},
 		{
 			"label": "Hörproben im Portfolio",
@@ -1347,11 +1383,20 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
   "internalLinks": [
     {
       "label": "Geigen- und Bratschenunterricht",
-      "href": "/unterricht/"
+      "href": "/unterricht/",
+      "note": "Überblick & kostenlose Probestunde"
     },
     {
       "label": "Unterricht für Erwachsene",
       "href": "/unterricht/geigenunterricht-erwachsene/"
+    },
+    {
+      "label": "Bratschenunterricht",
+      "href": "/unterricht/bratsche-unterricht/"
+    },
+    {
+      "label": "Nach einer Pause wieder einsteigen",
+      "href": "/ratgeber/geige-wiedereinstieg/"
     },
     {
       "label": "Geigenunterricht für Kinder",
@@ -1469,7 +1514,7 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
     },
     {
       "label": "Bratschenunterricht",
-      "href": "/unterricht/bratschenunterricht/"
+      "href": "/unterricht/bratsche-unterricht/"
     }
   ],
   "nextStep": {
@@ -1662,8 +1707,17 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
   ],
   "internalLinks": [
     {
-      "label": "Leistungsumfang kennenlernen",
-      "href": "/beerdigungen/"
+      "label": "Trauermusik live mit Viola",
+      "href": "/beerdigungen/",
+      "note": "Ablauf & kurzfristige Anfrage"
+    },
+    {
+      "label": "Lieder für die Beerdigung auswählen",
+      "href": "/ratgeber/trauermusik-repertoire/"
+    },
+    {
+      "label": "Abstimmung für Bestattungshäuser",
+      "href": "/fuer-bestattungshaeuser/"
     },
     {
       "label": "Hörproben der Viola",
@@ -1828,8 +1882,8 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
           "href": "/unterricht/geigenunterricht-erwachsene/"
         },
         {
-          "label": "Bratschenunterricht für Erwachsene",
-          "href": "/unterricht/bratschenunterricht-erwachsene/"
+          "label": "Bratschenunterricht kennenlernen",
+          "href": "/unterricht/bratsche-unterricht/"
         }
       ]
     },
@@ -1867,8 +1921,25 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
   ],
   "internalLinks": [
     {
-      "label": "Unterricht kennenlernen",
-      "href": "/unterricht/"
+      "label": "Geigen- und Bratschenunterricht",
+      "href": "/unterricht/",
+      "note": "Kostenlose Probestunde anfragen"
+    },
+    {
+      "label": "Unterricht für Erwachsene",
+      "href": "/unterricht/geigenunterricht-erwachsene/"
+    },
+    {
+      "label": "Unterricht in Köln",
+      "href": "/unterricht/koeln/"
+    },
+    {
+      "label": "Unterricht in Düsseldorf",
+      "href": "/unterricht/duesseldorf/"
+    },
+    {
+      "label": "Kostenlose Probestunde vorbereiten",
+      "href": "/ratgeber/geigen-probestunde/"
     },
     {
       "label": "Üben im Alltag planen",
@@ -1946,8 +2017,8 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
       ],
       "links": [
         {
-          "label": "Kirchliche Trauung mit Viola anfragen",
-          "href": "/hochzeiten/musik-kirchliche-trauung/"
+          "label": "Hochzeitsmusik mit Solo-Viola anfragen",
+          "href": "/hochzeiten/"
         }
       ]
     }
@@ -2127,8 +2198,8 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
       ],
       "links": [
         {
-          "label": "Musik beim Gartenfest anfragen",
-          "href": "/geburtstage/musik-gartenfest/"
+          "label": "Live-Musik für Geburtstage & Gartenfeste",
+          "href": "/geburtstage/"
         }
       ]
     },
@@ -2244,8 +2315,8 @@ export const RATGEBER_PAGES: RatgeberPage[] = [
       ],
       "links": [
         {
-          "label": "Hochzeitsmusik buchen",
-          "href": "/hochzeiten/hochzeitsmusik-buchen/"
+          "label": "Hochzeitsmusik mit Solo-Viola",
+          "href": "/hochzeiten/"
         },
         {
           "label": "Briefing für Eventteams",
